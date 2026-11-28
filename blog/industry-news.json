@@ -1,11 +1,31 @@
 {
   "version": 1,
-  "checked_at": "2026-11-27T09:43:23.111378Z",
-  "last_success_at": "2026-11-27T09:43:23.111378Z",
-  "last_changed_at": "2026-11-26T05:08:17.363672Z",
+  "checked_at": "2026-11-28T11:54:44.772229Z",
+  "last_success_at": "2026-11-28T11:54:44.772229Z",
+  "last_changed_at": "2026-11-28T11:54:44.772229Z",
   "status": "complete",
-  "new_count": 0,
+  "new_count": 2,
   "articles": [
+    {
+      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+      "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
+      "published_at": "2026-11-27T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-11-28T11:54:44.772229Z"
+    },
+    {
+      "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
+      "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
+      "published_at": "2026-11-26T14:00:02Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-11-28T11:54:44.772229Z"
+    },
     {
       "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
       "url": "https://supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
@@ -177,16 +197,6 @@
       "first_seen_at": "2026-11-18T03:04:56.659961Z"
     },
     {
-      "title": "AI Is Giving Optical Computing Another Shot",
-      "url": "https://spectrum.ieee.org/optical-computing-ai",
-      "published_at": "2026-11-17T14:00:03Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-18T03:04:56.659961Z"
-    },
-    {
       "title": "Growing Fast? Your Management System Needs to Keep Up",
       "url": "https://lean.org/the-lean-post/articles/growing-fast-your-management-system-needs-to-keep-up/",
       "published_at": "2026-11-17T10:00:00Z",
@@ -205,16 +215,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-11-17T08:01:15.213036Z"
-    },
-    {
-      "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
-      "url": "https://spectrum.ieee.org/telesurgery-stroke",
-      "published_at": "2026-11-16T14:00:02Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-17T00:42:24.709474Z"
     },
     {
       "title": "Revisiting the Toyota Production System in the Age of AI Coding Agents",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-11-27T09:43:23.111378Z",
+      "checked_at": "2026-11-28T11:54:44.772229Z",
       "status": "success",
-      "last_success_at": "2026-11-27T09:43:23.111378Z",
+      "last_success_at": "2026-11-28T11:54:44.772229Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-11-27T09:43:23.111378Z",
+      "checked_at": "2026-11-28T11:54:44.772229Z",
       "status": "success",
-      "last_success_at": "2026-11-27T09:43:23.111378Z",
+      "last_success_at": "2026-11-28T11:54:44.772229Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-11-27T09:43:23.111378Z",
+      "checked_at": "2026-11-28T11:54:44.772229Z",
       "status": "success",
-      "last_success_at": "2026-11-27T09:43:23.111378Z",
+      "last_success_at": "2026-11-28T11:54:44.772229Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-11-27T09:43:23.111378Z",
+      "checked_at": "2026-11-28T11:54:44.772229Z",
       "status": "success",
-      "last_success_at": "2026-11-27T09:43:23.111378Z",
+      "last_success_at": "2026-11-28T11:54:44.772229Z",
       "error": null,
       "article_count": 0
     }
