@@ -1,11 +1,51 @@
 {
   "version": 1,
-  "checked_at": "2026-11-29T10:32:22.831952Z",
-  "last_success_at": "2026-11-29T10:32:22.831952Z",
-  "last_changed_at": "2026-11-28T11:54:44.772229Z",
+  "checked_at": "2026-11-30T11:44:31.439798Z",
+  "last_success_at": "2026-11-30T11:44:31.439798Z",
+  "last_changed_at": "2026-11-30T11:44:31.439798Z",
   "status": "complete",
-  "new_count": 0,
+  "new_count": 4,
   "articles": [
+    {
+      "title": "Leaders say AI is making room for a new kind of procurement team",
+      "url": "https://supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
+      "published_at": "2026-11-30T10:00:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "procurement",
+      "first_seen_at": "2026-11-30T11:44:31.439798Z"
+    },
+    {
+      "title": "Navigating uncertainty: How to improve supply chain resilience in 2027",
+      "url": "https://supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/",
+      "published_at": "2026-11-30T10:00:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-11-30T11:44:31.439798Z"
+    },
+    {
+      "title": "How to choose a 3PL provider for warehousing",
+      "url": "https://supplychaindive.com/spons/how-to-choose-a-3pl-provider-for-warehousing/875429/",
+      "published_at": "2026-11-30T10:00:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-11-30T11:44:31.439798Z"
+    },
+    {
+      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+      "published_at": "2026-11-28T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-11-30T11:44:31.439798Z"
+    },
     {
       "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
       "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
@@ -97,36 +137,6 @@
       "first_seen_at": "2026-11-25T13:04:17.812761Z"
     },
     {
-      "title": "Under Armour continues efforts to trim SKUs, lead times",
-      "url": "https://supplychaindive.com/news/under-armour-continues-efforts-to-trim-skus-lead-times/875483/",
-      "published_at": "2026-11-24T15:36:03Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-11-25T13:04:17.812761Z"
-    },
-    {
-      "title": "FedEx, UPS’ upcoming rate hikes: What shippers should know",
-      "url": "https://supplychaindive.com/news/fedex-ups-upcoming-rate-hikes-what-shippers-should-know/875495/",
-      "published_at": "2026-11-24T15:21:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-11-25T13:04:17.812761Z"
-    },
-    {
-      "title": "Tropical Smoothie powers expansion with strong supplier relationships, data strategy",
-      "url": "https://supplychaindive.com/news/tropical-smoothie-powers-expansion-with-strong-supplier-relationships-data/875588/",
-      "published_at": "2026-11-24T15:01:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "procurement",
-      "first_seen_at": "2026-11-25T13:04:17.812761Z"
-    },
-    {
       "title": "Same Questions, Different Answers: A Lean Transformation at Year One and Year Five",
       "url": "https://lean.org/the-lean-post/articles/same-questions-different-answers-a-lean-transformation-at-year-one-and-year-five/",
       "published_at": "2026-11-23T10:35:00Z",
@@ -187,16 +197,6 @@
       "first_seen_at": "2026-11-19T08:51:41.763267Z"
     },
     {
-      "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-      "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-      "published_at": "2026-11-17T19:00:03Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-18T03:04:56.659961Z"
-    },
-    {
       "title": "Growing Fast? Your Management System Needs to Keep Up",
       "url": "https://lean.org/the-lean-post/articles/growing-fast-your-management-system-needs-to-keep-up/",
       "published_at": "2026-11-17T10:00:00Z",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-11-29T10:32:22.831952Z",
+      "checked_at": "2026-11-30T11:44:31.439798Z",
       "status": "success",
-      "last_success_at": "2026-11-29T10:32:22.831952Z",
+      "last_success_at": "2026-11-30T11:44:31.439798Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-11-29T10:32:22.831952Z",
+      "checked_at": "2026-11-30T11:44:31.439798Z",
       "status": "success",
-      "last_success_at": "2026-11-29T10:32:22.831952Z",
+      "last_success_at": "2026-11-30T11:44:31.439798Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-11-29T10:32:22.831952Z",
+      "checked_at": "2026-11-30T11:44:31.439798Z",
       "status": "success",
-      "last_success_at": "2026-11-29T10:32:22.831952Z",
+      "last_success_at": "2026-11-30T11:44:31.439798Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-11-29T10:32:22.831952Z",
+      "checked_at": "2026-11-30T11:44:31.439798Z",
       "status": "success",
-      "last_success_at": "2026-11-29T10:32:22.831952Z",
+      "last_success_at": "2026-11-30T11:44:31.439798Z",
       "error": null,
       "article_count": 0
     }
