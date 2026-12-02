@@ -1,40 +1,130 @@
 {
   "version": 1,
-  "checked_at": "2026-11-30T11:44:31.439798Z",
-  "last_success_at": "2026-11-30T11:44:31.439798Z",
-  "last_changed_at": "2026-11-30T11:44:31.439798Z",
-  "status": "complete",
-  "new_count": 4,
+  "checked_at": "2026-12-02T17:30:54.289000Z",
+  "last_success_at": "2026-12-02T17:30:54.289000Z",
+  "last_changed_at": "2026-12-02T17:30:54.289000Z",
+  "status": "partial",
+  "new_count": 12,
   "articles": [
     {
-      "title": "Leaders say AI is making room for a new kind of procurement team",
-      "url": "https://supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
-      "published_at": "2026-11-30T10:00:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "procurement",
-      "first_seen_at": "2026-11-30T11:44:31.439798Z"
-    },
-    {
-      "title": "Navigating uncertainty: How to improve supply chain resilience in 2027",
-      "url": "https://supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/",
-      "published_at": "2026-11-30T10:00:00Z",
+      "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
+      "url": "https://supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
+      "published_at": "2026-12-02T15:16:00Z",
       "date_kind": "published",
       "source_id": "supply-chain-dive",
       "source": "Supply Chain Dive",
       "topic": "supply-chain",
-      "first_seen_at": "2026-11-30T11:44:31.439798Z"
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
     },
     {
-      "title": "How to choose a 3PL provider for warehousing",
-      "url": "https://supplychaindive.com/spons/how-to-choose-a-3pl-provider-for-warehousing/875429/",
-      "published_at": "2026-11-30T10:00:00Z",
+      "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+      "url": "https://spectrum.ieee.org/ieee-president-note-december-2026",
+      "published_at": "2026-12-01T19:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "Walmart’s in-store Symbotic fulfillment system going live in 2027",
+      "url": "https://supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/",
+      "published_at": "2026-12-01T16:26:44Z",
       "date_kind": "published",
       "source_id": "supply-chain-dive",
       "source": "Supply Chain Dive",
       "topic": "supply-chain",
-      "first_seen_at": "2026-11-30T11:44:31.439798Z"
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
+      "url": "https://supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+      "published_at": "2026-12-01T15:41:59Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+      "url": "https://spectrum.ieee.org/erector-set-inventor",
+      "published_at": "2026-12-01T15:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "Dole Packaged Foods to close plants to streamline supply chain",
+      "url": "https://supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/",
+      "published_at": "2026-12-01T14:59:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "ADM turns to biotechnology to navigate protein supply risks",
+      "url": "https://supplychaindive.com/news/adm-turns-to-biotechnology-to-navigate-protein-supply-risks/875883/",
+      "published_at": "2026-12-01T14:54:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+      "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
+      "published_at": "2026-12-01T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "PMI expands in November for 11th consecutive month",
+      "url": "https://supplychaindive.com/news/pmi-expands-in-november-for-11th-consecutive-month/876031/",
+      "published_at": "2026-12-01T13:56:18Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "Tyson takes steps to boost beef supply as production reset shows promise",
+      "url": "https://supplychaindive.com/news/tyson-takes-steps-to-boost-beef-supply-as-production-reset-shows-promise/875902/",
+      "published_at": "2026-12-01T12:06:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "BJ’s launches first wave of SKU reset",
+      "url": "https://supplychaindive.com/news/bjs-launches-first-wave-of-sku-reset/875522/",
+      "published_at": "2026-11-30T15:39:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+    },
+    {
+      "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+      "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+      "published_at": "2026-11-29T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-02T17:30:54.289000Z"
     },
     {
       "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
@@ -67,46 +157,6 @@
       "first_seen_at": "2026-11-28T11:54:44.772229Z"
     },
     {
-      "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
-      "url": "https://supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
-      "published_at": "2026-11-25T18:41:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-11-26T05:08:17.363672Z"
-    },
-    {
-      "title": "US readies tariffs over manufacturing capacity, production concerns",
-      "url": "https://supplychaindive.com/news/us-readies-tariffs-over-manufacturing-capacity-production-concerns/875639/",
-      "published_at": "2026-11-25T16:34:26Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-11-26T05:08:17.363672Z"
-    },
-    {
-      "title": "PETA alleges animal abuse in PepsiCo’s supply chain",
-      "url": "https://supplychaindive.com/news/peta-alleges-animal-abuse-in-pepsicos-supply-chain/875654/",
-      "published_at": "2026-11-25T16:17:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-11-26T05:08:17.363672Z"
-    },
-    {
-      "title": "USPS to upgrade 16 sites just before peak season rush",
-      "url": "https://supplychaindive.com/news/usps-to-upgrade-16-sites-just-before-peak-season-rush/875592/",
-      "published_at": "2026-11-25T13:57:27Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-11-26T05:08:17.363672Z"
-    },
-    {
       "title": "Paving the Cow Paths at Machine Speed",
       "url": "https://lean.org/the-lean-post/articles/paving-the-cow-paths-at-machine-speed/",
       "published_at": "2026-11-25T11:00:00Z",
@@ -127,16 +177,6 @@
       "first_seen_at": "2026-11-25T13:04:17.812761Z"
     },
     {
-      "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
-      "url": "https://supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
-      "published_at": "2026-11-24T17:11:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-11-25T13:04:17.812761Z"
-    },
-    {
       "title": "Same Questions, Different Answers: A Lean Transformation at Year One and Year Five",
       "url": "https://lean.org/the-lean-post/articles/same-questions-different-answers-a-lean-transformation-at-year-one-and-year-five/",
       "published_at": "2026-11-23T10:35:00Z",
@@ -147,26 +187,6 @@
       "first_seen_at": "2026-11-24T04:17:05.103769Z"
     },
     {
-      "title": "I Don’t Trust Visual Recordings Anymore. But One Day I Will Again",
-      "url": "https://spectrum.ieee.org/fighting-back-against-deep-fakes",
-      "published_at": "2026-11-20T14:00:03Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-21T08:20:03.019803Z"
-    },
-    {
-      "title": "Community-Focused Academic Brings AI Tools to Colorado Farmers",
-      "url": "https://spectrum.ieee.org/ai-tools-for-rural-communities",
-      "published_at": "2026-11-19T19:00:02Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-20T04:43:07.091105Z"
-    },
-    {
       "title": "The Answer to Organizational Complexity: Build in Lean Product and Process Capability",
       "url": "https://lean.org/the-lean-post/articles/the-answer-to-organizational-complexity-build-in-lean-product-and-process-capability/",
       "published_at": "2026-11-19T14:36:28Z",
@@ -175,26 +195,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-11-20T04:43:07.091105Z"
-    },
-    {
-      "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
-      "url": "https://spectrum.ieee.org/ai-superintelligence-debate",
-      "published_at": "2026-11-19T12:00:03Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-20T04:43:07.091105Z"
-    },
-    {
-      "title": "Build a Personal Brand to Help Employers Find You",
-      "url": "https://spectrum.ieee.org/personal-branding-for-engineers",
-      "published_at": "2026-11-18T17:33:26Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-19T08:51:41.763267Z"
     },
     {
       "title": "Growing Fast? Your Management System Needs to Keep Up",
@@ -235,16 +235,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-11-17T00:42:24.709474Z"
-    },
-    {
-      "title": "Back at Appliance Park, Ten Years Later",
-      "url": "https://lean.org/the-lean-post/articles/back-at-appliance-park-ten-years-later/",
-      "published_at": "2026-11-02T13:48:22Z",
-      "date_kind": "published",
-      "source_id": "lean-enterprise",
-      "source": "Lean Enterprise Institute",
-      "topic": "operations",
-      "first_seen_at": "2026-11-17T00:42:24.709474Z"
     }
   ],
   "sources": [
@@ -253,9 +243,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-11-30T11:44:31.439798Z",
+      "checked_at": "2026-12-02T17:30:54.289000Z",
       "status": "success",
-      "last_success_at": "2026-11-30T11:44:31.439798Z",
+      "last_success_at": "2026-12-02T17:30:54.289000Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +254,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-11-30T11:44:31.439798Z",
+      "checked_at": "2026-12-02T17:30:54.289000Z",
       "status": "success",
-      "last_success_at": "2026-11-30T11:44:31.439798Z",
+      "last_success_at": "2026-12-02T17:30:54.289000Z",
       "error": null,
       "article_count": 8
     },
@@ -275,20 +265,20 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-11-30T11:44:31.439798Z",
-      "status": "success",
+      "checked_at": "2026-12-02T17:30:54.289000Z",
+      "status": "failed",
       "last_success_at": "2026-11-30T11:44:31.439798Z",
-      "error": null,
-      "article_count": 8
+      "error": "feed_unavailable",
+      "article_count": 7
     },
     {
       "id": "mit-ctl",
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-11-30T11:44:31.439798Z",
+      "checked_at": "2026-12-02T17:30:54.289000Z",
       "status": "success",
-      "last_success_at": "2026-11-30T11:44:31.439798Z",
+      "last_success_at": "2026-12-02T17:30:54.289000Z",
       "error": null,
       "article_count": 0
     }
