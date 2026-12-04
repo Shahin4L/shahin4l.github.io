@@ -1,11 +1,71 @@
 {
   "version": 1,
-  "checked_at": "2026-12-02T17:30:54.289000Z",
-  "last_success_at": "2026-12-02T17:30:54.289000Z",
-  "last_changed_at": "2026-12-02T17:30:54.289000Z",
-  "status": "partial",
-  "new_count": 12,
+  "checked_at": "2026-12-04T10:17:44.487830Z",
+  "last_success_at": "2026-12-04T10:17:44.487830Z",
+  "last_changed_at": "2026-12-04T10:17:44.487830Z",
+  "status": "complete",
+  "new_count": 10,
   "articles": [
+    {
+      "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
+      "url": "https://supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
+      "published_at": "2026-12-03T21:02:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
+    },
+    {
+      "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+      "url": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+      "published_at": "2026-12-03T19:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
+    },
+    {
+      "title": "Paper, plastic groups respond to new tariff proposal",
+      "url": "https://supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
+      "published_at": "2026-12-03T14:53:38Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
+    },
+    {
+      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
+      "url": "https://supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
+      "published_at": "2026-12-03T12:34:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
+    },
+    {
+      "title": "Walmart obtains permit to open Massachusetts e-commerce fulfillment site",
+      "url": "https://supplychaindive.com/news/walmart-obtains-permit-to-open-massachusetts-e-commerce-fulfillment-site/876170/",
+      "published_at": "2026-12-03T12:29:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
+    },
+    {
+      "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
+      "url": "https://supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
+      "published_at": "2026-12-02T15:48:04Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
+    },
     {
       "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
       "url": "https://supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
@@ -17,6 +77,26 @@
       "first_seen_at": "2026-12-02T17:30:54.289000Z"
     },
     {
+      "title": "ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles",
+      "url": "https://supplychaindive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/876133/",
+      "published_at": "2026-12-02T14:48:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
+    },
+    {
+      "title": "CBP preps new rules for foreign businesses to import goods in 2027",
+      "url": "https://supplychaindive.com/news/cbp-preps-new-rules-for-foreign-businesses-to-import-goods-in-2027/876048/",
+      "published_at": "2026-12-02T13:11:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
+    },
+    {
       "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
       "url": "https://spectrum.ieee.org/ieee-president-note-december-2026",
       "published_at": "2026-12-01T19:00:01Z",
@@ -24,26 +104,6 @@
       "source_id": "ieee-spectrum",
       "source": "IEEE Spectrum",
       "topic": "engineering",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
-    },
-    {
-      "title": "Walmart’s in-store Symbotic fulfillment system going live in 2027",
-      "url": "https://supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/",
-      "published_at": "2026-12-01T16:26:44Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
-    },
-    {
-      "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
-      "url": "https://supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
-      "published_at": "2026-12-01T15:41:59Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
       "first_seen_at": "2026-12-02T17:30:54.289000Z"
     },
     {
@@ -57,26 +117,6 @@
       "first_seen_at": "2026-12-02T17:30:54.289000Z"
     },
     {
-      "title": "Dole Packaged Foods to close plants to streamline supply chain",
-      "url": "https://supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/",
-      "published_at": "2026-12-01T14:59:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
-    },
-    {
-      "title": "ADM turns to biotechnology to navigate protein supply risks",
-      "url": "https://supplychaindive.com/news/adm-turns-to-biotechnology-to-navigate-protein-supply-risks/875883/",
-      "published_at": "2026-12-01T14:54:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
-    },
-    {
       "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
       "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
       "published_at": "2026-12-01T14:00:01Z",
@@ -87,34 +127,24 @@
       "first_seen_at": "2026-12-02T17:30:54.289000Z"
     },
     {
-      "title": "PMI expands in November for 11th consecutive month",
-      "url": "https://supplychaindive.com/news/pmi-expands-in-november-for-11th-consecutive-month/876031/",
-      "published_at": "2026-12-01T13:56:18Z",
+      "title": "What our Beloved Dogs Can Teach Us about Improving Operations and Creating “Flow”",
+      "url": "https://lean.org/the-lean-post/articles/what-our-beloved-dogs-can-teach-us-about-improving-operations-and-creating-flow/",
+      "published_at": "2026-12-01T10:21:00Z",
       "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+      "source_id": "lean-enterprise",
+      "source": "Lean Enterprise Institute",
+      "topic": "operations",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
     },
     {
-      "title": "Tyson takes steps to boost beef supply as production reset shows promise",
-      "url": "https://supplychaindive.com/news/tyson-takes-steps-to-boost-beef-supply-as-production-reset-shows-promise/875902/",
-      "published_at": "2026-12-01T12:06:00Z",
+      "title": "Tiny Trucks, Giant Lessons: Toyota’s Mega-Experiments in Learning by Doing",
+      "url": "https://lean.org/the-lean-post/articles/tiny-trucks-giant-lessons-toyotas-mega-experiments-in-learning-by-doing/",
+      "published_at": "2026-11-30T14:25:50Z",
       "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
-    },
-    {
-      "title": "BJ’s launches first wave of SKU reset",
-      "url": "https://supplychaindive.com/news/bjs-launches-first-wave-of-sku-reset/875522/",
-      "published_at": "2026-11-30T15:39:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
+      "source_id": "lean-enterprise",
+      "source": "Lean Enterprise Institute",
+      "topic": "operations",
+      "first_seen_at": "2026-12-04T10:17:44.487830Z"
     },
     {
       "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
@@ -167,16 +197,6 @@
       "first_seen_at": "2026-11-25T13:04:17.812761Z"
     },
     {
-      "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
-      "url": "https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo",
-      "published_at": "2026-11-24T19:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-25T13:04:17.812761Z"
-    },
-    {
       "title": "Same Questions, Different Answers: A Lean Transformation at Year One and Year Five",
       "url": "https://lean.org/the-lean-post/articles/same-questions-different-answers-a-lean-transformation-at-year-one-and-year-five/",
       "published_at": "2026-11-23T10:35:00Z",
@@ -225,16 +245,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-11-17T00:42:24.709474Z"
-    },
-    {
-      "title": "Raising the Floor and the Ceiling: How Toyota Turned Practical Wisdom into Curriculum",
-      "url": "https://lean.org/the-lean-post/articles/raising-the-floor-and-the-ceiling-how-toyota-turned-practical-wisdom-into-curriculum/",
-      "published_at": "2026-11-03T14:47:38Z",
-      "date_kind": "published",
-      "source_id": "lean-enterprise",
-      "source": "Lean Enterprise Institute",
-      "topic": "operations",
-      "first_seen_at": "2026-11-17T00:42:24.709474Z"
     }
   ],
   "sources": [
@@ -243,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-02T17:30:54.289000Z",
+      "checked_at": "2026-12-04T10:17:44.487830Z",
       "status": "success",
-      "last_success_at": "2026-12-02T17:30:54.289000Z",
+      "last_success_at": "2026-12-04T10:17:44.487830Z",
       "error": null,
       "article_count": 8
     },
@@ -254,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-02T17:30:54.289000Z",
+      "checked_at": "2026-12-04T10:17:44.487830Z",
       "status": "success",
-      "last_success_at": "2026-12-02T17:30:54.289000Z",
+      "last_success_at": "2026-12-04T10:17:44.487830Z",
       "error": null,
       "article_count": 8
     },
@@ -265,20 +275,20 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-02T17:30:54.289000Z",
-      "status": "failed",
-      "last_success_at": "2026-11-30T11:44:31.439798Z",
-      "error": "feed_unavailable",
-      "article_count": 7
+      "checked_at": "2026-12-04T10:17:44.487830Z",
+      "status": "success",
+      "last_success_at": "2026-12-04T10:17:44.487830Z",
+      "error": null,
+      "article_count": 8
     },
     {
       "id": "mit-ctl",
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-02T17:30:54.289000Z",
+      "checked_at": "2026-12-04T10:17:44.487830Z",
       "status": "success",
-      "last_success_at": "2026-12-02T17:30:54.289000Z",
+      "last_success_at": "2026-12-04T10:17:44.487830Z",
       "error": null,
       "article_count": 0
     }
