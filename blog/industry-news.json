@@ -1,11 +1,51 @@
 {
   "version": 1,
-  "checked_at": "2026-12-04T10:17:44.487830Z",
-  "last_success_at": "2026-12-04T10:17:44.487830Z",
-  "last_changed_at": "2026-12-04T10:17:44.487830Z",
+  "checked_at": "2026-12-05T12:06:27.375207Z",
+  "last_success_at": "2026-12-05T12:06:27.375207Z",
+  "last_changed_at": "2026-12-05T12:06:27.375207Z",
   "status": "complete",
-  "new_count": 10,
+  "new_count": 4,
   "articles": [
+    {
+      "title": "Shippers aim to scale transport provider networks in 2027",
+      "url": "https://supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/",
+      "published_at": "2026-12-04T15:51:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-05T12:06:27.375207Z"
+    },
+    {
+      "title": "How B2B payments are evolving",
+      "url": "https://supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
+      "published_at": "2026-12-04T15:24:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-05T12:06:27.375207Z"
+    },
+    {
+      "title": "UniUni could reduce US operations via potential Gofo deal, lawsuit claims",
+      "url": "https://supplychaindive.com/news/uniuni-could-reduce-us-operations-via-potential-gofo-deal-lawsuit-claims/875988/",
+      "published_at": "2026-12-04T14:58:49Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-05T12:06:27.375207Z"
+    },
+    {
+      "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "published_at": "2026-12-04T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-05T12:06:27.375207Z"
+    },
     {
       "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
       "url": "https://supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
@@ -60,36 +100,6 @@
       "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
       "url": "https://supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
       "published_at": "2026-12-02T15:48:04Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-04T10:17:44.487830Z"
-    },
-    {
-      "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
-      "url": "https://supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
-      "published_at": "2026-12-02T15:16:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
-    },
-    {
-      "title": "ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles",
-      "url": "https://supplychaindive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/876133/",
-      "published_at": "2026-12-02T14:48:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-04T10:17:44.487830Z"
-    },
-    {
-      "title": "CBP preps new rules for foreign businesses to import goods in 2027",
-      "url": "https://supplychaindive.com/news/cbp-preps-new-rules-for-foreign-businesses-to-import-goods-in-2027/876048/",
-      "published_at": "2026-12-02T13:11:00Z",
       "date_kind": "published",
       "source_id": "supply-chain-dive",
       "source": "Supply Chain Dive",
@@ -177,16 +187,6 @@
       "first_seen_at": "2026-11-28T11:54:44.772229Z"
     },
     {
-      "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
-      "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
-      "published_at": "2026-11-26T14:00:02Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-28T11:54:44.772229Z"
-    },
-    {
       "title": "Paving the Cow Paths at Machine Speed",
       "url": "https://lean.org/the-lean-post/articles/paving-the-cow-paths-at-machine-speed/",
       "published_at": "2026-11-25T11:00:00Z",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-04T10:17:44.487830Z",
+      "checked_at": "2026-12-05T12:06:27.375207Z",
       "status": "success",
-      "last_success_at": "2026-12-04T10:17:44.487830Z",
+      "last_success_at": "2026-12-05T12:06:27.375207Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-04T10:17:44.487830Z",
+      "checked_at": "2026-12-05T12:06:27.375207Z",
       "status": "success",
-      "last_success_at": "2026-12-04T10:17:44.487830Z",
+      "last_success_at": "2026-12-05T12:06:27.375207Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-04T10:17:44.487830Z",
+      "checked_at": "2026-12-05T12:06:27.375207Z",
       "status": "success",
-      "last_success_at": "2026-12-04T10:17:44.487830Z",
+      "last_success_at": "2026-12-05T12:06:27.375207Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-04T10:17:44.487830Z",
+      "checked_at": "2026-12-05T12:06:27.375207Z",
       "status": "success",
-      "last_success_at": "2026-12-04T10:17:44.487830Z",
+      "last_success_at": "2026-12-05T12:06:27.375207Z",
       "error": null,
       "article_count": 0
     }
