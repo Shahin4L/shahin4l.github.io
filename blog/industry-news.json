@@ -1,11 +1,21 @@
 {
   "version": 1,
-  "checked_at": "2026-12-05T12:06:27.375207Z",
-  "last_success_at": "2026-12-05T12:06:27.375207Z",
-  "last_changed_at": "2026-12-05T12:06:27.375207Z",
+  "checked_at": "2026-12-06T12:03:53.494429Z",
+  "last_success_at": "2026-12-06T12:03:53.494429Z",
+  "last_changed_at": "2026-12-06T12:03:53.494429Z",
   "status": "complete",
-  "new_count": 4,
+  "new_count": 1,
   "articles": [
+    {
+      "title": "The Ups and Downs of Robot Sounds",
+      "url": "https://spectrum.ieee.org/robot-sounds",
+      "published_at": "2026-12-05T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-06T12:03:53.494429Z"
+    },
     {
       "title": "Shippers aim to scale transport provider networks in 2027",
       "url": "https://supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/",
@@ -177,16 +187,6 @@
       "first_seen_at": "2026-11-30T11:44:31.439798Z"
     },
     {
-      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-      "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "published_at": "2026-11-27T14:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-28T11:54:44.772229Z"
-    },
-    {
       "title": "Paving the Cow Paths at Machine Speed",
       "url": "https://lean.org/the-lean-post/articles/paving-the-cow-paths-at-machine-speed/",
       "published_at": "2026-11-25T11:00:00Z",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-05T12:06:27.375207Z",
+      "checked_at": "2026-12-06T12:03:53.494429Z",
       "status": "success",
-      "last_success_at": "2026-12-05T12:06:27.375207Z",
+      "last_success_at": "2026-12-06T12:03:53.494429Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-05T12:06:27.375207Z",
+      "checked_at": "2026-12-06T12:03:53.494429Z",
       "status": "success",
-      "last_success_at": "2026-12-05T12:06:27.375207Z",
+      "last_success_at": "2026-12-06T12:03:53.494429Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-05T12:06:27.375207Z",
+      "checked_at": "2026-12-06T12:03:53.494429Z",
       "status": "success",
-      "last_success_at": "2026-12-05T12:06:27.375207Z",
+      "last_success_at": "2026-12-06T12:03:53.494429Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-05T12:06:27.375207Z",
+      "checked_at": "2026-12-06T12:03:53.494429Z",
       "status": "success",
-      "last_success_at": "2026-12-05T12:06:27.375207Z",
+      "last_success_at": "2026-12-06T12:03:53.494429Z",
       "error": null,
       "article_count": 0
     }
