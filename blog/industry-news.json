@@ -1,11 +1,21 @@
 {
   "version": 1,
-  "checked_at": "2026-12-06T12:03:53.494429Z",
-  "last_success_at": "2026-12-06T12:03:53.494429Z",
-  "last_changed_at": "2026-12-06T12:03:53.494429Z",
+  "checked_at": "2026-12-07T13:40:14.085453Z",
+  "last_success_at": "2026-12-07T13:40:14.085453Z",
+  "last_changed_at": "2026-12-07T13:40:14.085453Z",
   "status": "complete",
   "new_count": 1,
   "articles": [
+    {
+      "title": "How goods-to-person automation helps distributors increase throughput without adding space",
+      "url": "https://supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
+      "published_at": "2026-12-07T10:00:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-07T13:40:14.085453Z"
+    },
     {
       "title": "The Ups and Downs of Robot Sounds",
       "url": "https://spectrum.ieee.org/robot-sounds",
@@ -104,16 +114,6 @@
       "source_id": "supply-chain-dive",
       "source": "Supply Chain Dive",
       "topic": "supply-chain",
-      "first_seen_at": "2026-12-04T10:17:44.487830Z"
-    },
-    {
-      "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
-      "url": "https://supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
-      "published_at": "2026-12-02T15:48:04Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
       "first_seen_at": "2026-12-04T10:17:44.487830Z"
     },
     {
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-06T12:03:53.494429Z",
+      "checked_at": "2026-12-07T13:40:14.085453Z",
       "status": "success",
-      "last_success_at": "2026-12-06T12:03:53.494429Z",
+      "last_success_at": "2026-12-07T13:40:14.085453Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-06T12:03:53.494429Z",
+      "checked_at": "2026-12-07T13:40:14.085453Z",
       "status": "success",
-      "last_success_at": "2026-12-06T12:03:53.494429Z",
+      "last_success_at": "2026-12-07T13:40:14.085453Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-06T12:03:53.494429Z",
+      "checked_at": "2026-12-07T13:40:14.085453Z",
       "status": "success",
-      "last_success_at": "2026-12-06T12:03:53.494429Z",
+      "last_success_at": "2026-12-07T13:40:14.085453Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-06T12:03:53.494429Z",
+      "checked_at": "2026-12-07T13:40:14.085453Z",
       "status": "success",
-      "last_success_at": "2026-12-06T12:03:53.494429Z",
+      "last_success_at": "2026-12-07T13:40:14.085453Z",
       "error": null,
       "article_count": 0
     }
