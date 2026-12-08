@@ -1,11 +1,61 @@
 {
   "version": 1,
-  "checked_at": "2026-12-07T13:40:14.085453Z",
-  "last_success_at": "2026-12-07T13:40:14.085453Z",
-  "last_changed_at": "2026-12-07T13:40:14.085453Z",
+  "checked_at": "2026-12-08T03:35:06.840216Z",
+  "last_success_at": "2026-12-08T03:35:06.840216Z",
+  "last_changed_at": "2026-12-08T03:35:06.840216Z",
   "status": "complete",
-  "new_count": 1,
+  "new_count": 5,
   "articles": [
+    {
+      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+      "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+      "published_at": "2026-12-07T19:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-08T03:35:06.840216Z"
+    },
+    {
+      "title": "What’s Missing in Your Lean Management System?",
+      "url": "https://lean.org/the-lean-post/articles/whats-missing-in-your-lean-management-system/",
+      "published_at": "2026-12-07T14:57:12Z",
+      "date_kind": "published",
+      "source_id": "lean-enterprise",
+      "source": "Lean Enterprise Institute",
+      "topic": "operations",
+      "first_seen_at": "2026-12-08T03:35:06.840216Z"
+    },
+    {
+      "title": "Mars inks California solar deal to cut supply chain emissions",
+      "url": "https://supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/",
+      "published_at": "2026-12-07T14:57:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-08T03:35:06.840216Z"
+    },
+    {
+      "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
+      "url": "https://supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
+      "published_at": "2026-12-07T14:29:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-08T03:35:06.840216Z"
+    },
+    {
+      "title": "USPS projects more package shipping revenue in FY27, but a bigger net loss",
+      "url": "https://supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/",
+      "published_at": "2026-12-07T14:23:01Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-08T03:35:06.840216Z"
+    },
     {
       "title": "How goods-to-person automation helps distributors increase throughput without adding space",
       "url": "https://supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
@@ -87,36 +137,6 @@
       "first_seen_at": "2026-12-04T10:17:44.487830Z"
     },
     {
-      "title": "Paper, plastic groups respond to new tariff proposal",
-      "url": "https://supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
-      "published_at": "2026-12-03T14:53:38Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-04T10:17:44.487830Z"
-    },
-    {
-      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-      "url": "https://supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
-      "published_at": "2026-12-03T12:34:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-04T10:17:44.487830Z"
-    },
-    {
-      "title": "Walmart obtains permit to open Massachusetts e-commerce fulfillment site",
-      "url": "https://supplychaindive.com/news/walmart-obtains-permit-to-open-massachusetts-e-commerce-fulfillment-site/876170/",
-      "published_at": "2026-12-03T12:29:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-04T10:17:44.487830Z"
-    },
-    {
       "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
       "url": "https://spectrum.ieee.org/ieee-president-note-december-2026",
       "published_at": "2026-12-01T19:00:01Z",
@@ -177,16 +197,6 @@
       "first_seen_at": "2026-12-02T17:30:54.289000Z"
     },
     {
-      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "published_at": "2026-11-28T14:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-11-30T11:44:31.439798Z"
-    },
-    {
       "title": "Paving the Cow Paths at Machine Speed",
       "url": "https://lean.org/the-lean-post/articles/paving-the-cow-paths-at-machine-speed/",
       "published_at": "2026-11-25T11:00:00Z",
@@ -235,16 +245,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-11-17T08:01:15.213036Z"
-    },
-    {
-      "title": "Revisiting the Toyota Production System in the Age of AI Coding Agents",
-      "url": "https://lean.org/the-lean-post/articles/revisiting-the-toyota-production-system-in-the-age-of-ai-coding-agents/",
-      "published_at": "2026-11-09T10:06:00Z",
-      "date_kind": "published",
-      "source_id": "lean-enterprise",
-      "source": "Lean Enterprise Institute",
-      "topic": "operations",
-      "first_seen_at": "2026-11-17T00:42:24.709474Z"
     }
   ],
   "sources": [
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-07T13:40:14.085453Z",
+      "checked_at": "2026-12-08T03:35:06.840216Z",
       "status": "success",
-      "last_success_at": "2026-12-07T13:40:14.085453Z",
+      "last_success_at": "2026-12-08T03:35:06.840216Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-07T13:40:14.085453Z",
+      "checked_at": "2026-12-08T03:35:06.840216Z",
       "status": "success",
-      "last_success_at": "2026-12-07T13:40:14.085453Z",
+      "last_success_at": "2026-12-08T03:35:06.840216Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-07T13:40:14.085453Z",
+      "checked_at": "2026-12-08T03:35:06.840216Z",
       "status": "success",
-      "last_success_at": "2026-12-07T13:40:14.085453Z",
+      "last_success_at": "2026-12-08T03:35:06.840216Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-07T13:40:14.085453Z",
+      "checked_at": "2026-12-08T03:35:06.840216Z",
       "status": "success",
-      "last_success_at": "2026-12-07T13:40:14.085453Z",
+      "last_success_at": "2026-12-08T03:35:06.840216Z",
       "error": null,
       "article_count": 0
     }
