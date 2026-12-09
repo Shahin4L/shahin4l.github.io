@@ -1,11 +1,101 @@
 {
   "version": 1,
-  "checked_at": "2026-12-08T03:35:06.840216Z",
-  "last_success_at": "2026-12-08T03:35:06.840216Z",
-  "last_changed_at": "2026-12-08T03:35:06.840216Z",
+  "checked_at": "2026-12-09T14:58:16.669840Z",
+  "last_success_at": "2026-12-09T14:58:16.669840Z",
+  "last_changed_at": "2026-12-09T14:58:16.669840Z",
   "status": "complete",
-  "new_count": 5,
+  "new_count": 9,
   "articles": [
+    {
+      "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
+      "url": "https://supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/",
+      "published_at": "2026-12-09T14:50:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
+    {
+      "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
+      "url": "https://supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
+      "published_at": "2026-12-09T14:38:51Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
+    {
+      "title": "New Data Center Demos an Energy-Saving Mode",
+      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+      "published_at": "2026-12-09T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
+    {
+      "title": "Standardized Work for AI Coaching: What a SKILL.md File Is and How to Use It",
+      "url": "https://lean.org/the-lean-post/articles/standardized-work-for-ai-coaching-what-a-skill-md-file-is-and-how-to-use-it/",
+      "published_at": "2026-12-09T10:00:00Z",
+      "date_kind": "published",
+      "source_id": "lean-enterprise",
+      "source": "Lean Enterprise Institute",
+      "topic": "operations",
+      "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
+    {
+      "title": "Dollar General’s SKU cuts hit 1,600",
+      "url": "https://supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
+      "published_at": "2026-12-08T17:26:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
+    {
+      "title": "NMFTA evaluates potential mixed-freight rule update",
+      "url": "https://supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
+      "published_at": "2026-12-08T15:14:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
+    {
+      "title": "5 trends shaping today’s restaurant supply chains",
+      "url": "https://supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
+      "published_at": "2026-12-08T15:00:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
+    {
+      "title": "Amazon Shipping to raise rates, surcharges in 2027",
+      "url": "https://supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
+      "published_at": "2026-12-08T14:28:20Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
+    {
+      "title": "FedEx to scale freighter capacity amid MD-11 phase out",
+      "url": "https://supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/",
+      "published_at": "2026-12-08T12:06:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
     {
       "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
       "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
@@ -37,36 +127,6 @@
       "first_seen_at": "2026-12-08T03:35:06.840216Z"
     },
     {
-      "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
-      "url": "https://supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
-      "published_at": "2026-12-07T14:29:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-08T03:35:06.840216Z"
-    },
-    {
-      "title": "USPS projects more package shipping revenue in FY27, but a bigger net loss",
-      "url": "https://supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/",
-      "published_at": "2026-12-07T14:23:01Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-08T03:35:06.840216Z"
-    },
-    {
-      "title": "How goods-to-person automation helps distributors increase throughput without adding space",
-      "url": "https://supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
-      "published_at": "2026-12-07T10:00:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-07T13:40:14.085453Z"
-    },
-    {
       "title": "The Ups and Downs of Robot Sounds",
       "url": "https://spectrum.ieee.org/robot-sounds",
       "published_at": "2026-12-05T14:00:01Z",
@@ -77,36 +137,6 @@
       "first_seen_at": "2026-12-06T12:03:53.494429Z"
     },
     {
-      "title": "Shippers aim to scale transport provider networks in 2027",
-      "url": "https://supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/",
-      "published_at": "2026-12-04T15:51:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-05T12:06:27.375207Z"
-    },
-    {
-      "title": "How B2B payments are evolving",
-      "url": "https://supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
-      "published_at": "2026-12-04T15:24:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-05T12:06:27.375207Z"
-    },
-    {
-      "title": "UniUni could reduce US operations via potential Gofo deal, lawsuit claims",
-      "url": "https://supplychaindive.com/news/uniuni-could-reduce-us-operations-via-potential-gofo-deal-lawsuit-claims/875988/",
-      "published_at": "2026-12-04T14:58:49Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-05T12:06:27.375207Z"
-    },
-    {
       "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "published_at": "2026-12-04T14:00:01Z",
@@ -115,16 +145,6 @@
       "source": "IEEE Spectrum",
       "topic": "engineering",
       "first_seen_at": "2026-12-05T12:06:27.375207Z"
-    },
-    {
-      "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
-      "url": "https://supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
-      "published_at": "2026-12-03T21:02:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-04T10:17:44.487830Z"
     },
     {
       "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
@@ -187,16 +207,6 @@
       "first_seen_at": "2026-12-04T10:17:44.487830Z"
     },
     {
-      "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
-      "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
-      "published_at": "2026-11-29T14:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
-    },
-    {
       "title": "Paving the Cow Paths at Machine Speed",
       "url": "https://lean.org/the-lean-post/articles/paving-the-cow-paths-at-machine-speed/",
       "published_at": "2026-11-25T11:00:00Z",
@@ -235,16 +245,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-11-18T03:04:56.659961Z"
-    },
-    {
-      "title": "Yes, Lean Thinkers Are Luddites. The Original Kind.",
-      "url": "https://lean.org/the-lean-post/articles/yes-lean-thinkers-are-luddites-the-original-kind/",
-      "published_at": "2026-11-17T02:53:47Z",
-      "date_kind": "published",
-      "source_id": "lean-enterprise",
-      "source": "Lean Enterprise Institute",
-      "topic": "operations",
-      "first_seen_at": "2026-11-17T08:01:15.213036Z"
     }
   ],
   "sources": [
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-08T03:35:06.840216Z",
+      "checked_at": "2026-12-09T14:58:16.669840Z",
       "status": "success",
-      "last_success_at": "2026-12-08T03:35:06.840216Z",
+      "last_success_at": "2026-12-09T14:58:16.669840Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-08T03:35:06.840216Z",
+      "checked_at": "2026-12-09T14:58:16.669840Z",
       "status": "success",
-      "last_success_at": "2026-12-08T03:35:06.840216Z",
+      "last_success_at": "2026-12-09T14:58:16.669840Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-08T03:35:06.840216Z",
+      "checked_at": "2026-12-09T14:58:16.669840Z",
       "status": "success",
-      "last_success_at": "2026-12-08T03:35:06.840216Z",
+      "last_success_at": "2026-12-09T14:58:16.669840Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-08T03:35:06.840216Z",
+      "checked_at": "2026-12-09T14:58:16.669840Z",
       "status": "success",
-      "last_success_at": "2026-12-08T03:35:06.840216Z",
+      "last_success_at": "2026-12-09T14:58:16.669840Z",
       "error": null,
       "article_count": 0
     }
