@@ -1,11 +1,41 @@
 {
   "version": 1,
-  "checked_at": "2026-12-09T14:58:16.669840Z",
-  "last_success_at": "2026-12-09T14:58:16.669840Z",
-  "last_changed_at": "2026-12-09T14:58:16.669840Z",
+  "checked_at": "2026-12-10T05:45:15.488733Z",
+  "last_success_at": "2026-12-10T05:45:15.488733Z",
+  "last_changed_at": "2026-12-10T05:45:15.488733Z",
   "status": "complete",
-  "new_count": 9,
+  "new_count": 4,
   "articles": [
+    {
+      "title": "How to Future-Proof Careers in the Age of AI",
+      "url": "https://spectrum.ieee.org/future-proof-careers-ai",
+      "published_at": "2026-12-09T19:00:02Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-10T05:45:15.488733Z"
+    },
+    {
+      "title": "Transpacific ocean rates could rebound as Lunar New Year nears",
+      "url": "https://supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
+      "published_at": "2026-12-09T17:19:56Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-10T05:45:15.488733Z"
+    },
+    {
+      "title": "San Pedro Bay ports launch new truck voucher program",
+      "url": "https://supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/",
+      "published_at": "2026-12-09T15:00:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-10T05:45:15.488733Z"
+    },
     {
       "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
       "url": "https://supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/",
@@ -35,6 +65,16 @@
       "source": "IEEE Spectrum",
       "topic": "engineering",
       "first_seen_at": "2026-12-09T14:58:16.669840Z"
+    },
+    {
+      "title": "American Outdoor Brands prices tariffs into new products",
+      "url": "https://supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
+      "published_at": "2026-12-09T12:08:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-10T05:45:15.488733Z"
     },
     {
       "title": "Standardized Work for AI Coaching: What a SKILL.md File Is and How to Use It",
@@ -77,26 +117,6 @@
       "first_seen_at": "2026-12-09T14:58:16.669840Z"
     },
     {
-      "title": "Amazon Shipping to raise rates, surcharges in 2027",
-      "url": "https://supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
-      "published_at": "2026-12-08T14:28:20Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-09T14:58:16.669840Z"
-    },
-    {
-      "title": "FedEx to scale freighter capacity amid MD-11 phase out",
-      "url": "https://supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/",
-      "published_at": "2026-12-08T12:06:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-09T14:58:16.669840Z"
-    },
-    {
       "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
       "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
       "published_at": "2026-12-07T19:00:01Z",
@@ -114,16 +134,6 @@
       "source_id": "lean-enterprise",
       "source": "Lean Enterprise Institute",
       "topic": "operations",
-      "first_seen_at": "2026-12-08T03:35:06.840216Z"
-    },
-    {
-      "title": "Mars inks California solar deal to cut supply chain emissions",
-      "url": "https://supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/",
-      "published_at": "2026-12-07T14:57:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
       "first_seen_at": "2026-12-08T03:35:06.840216Z"
     },
     {
@@ -170,16 +180,6 @@
       "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
       "url": "https://spectrum.ieee.org/erector-set-inventor",
       "published_at": "2026-12-01T15:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-02T17:30:54.289000Z"
-    },
-    {
-      "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
-      "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
-      "published_at": "2026-12-01T14:00:01Z",
       "date_kind": "published",
       "source_id": "ieee-spectrum",
       "source": "IEEE Spectrum",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-09T14:58:16.669840Z",
+      "checked_at": "2026-12-10T05:45:15.488733Z",
       "status": "success",
-      "last_success_at": "2026-12-09T14:58:16.669840Z",
+      "last_success_at": "2026-12-10T05:45:15.488733Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-09T14:58:16.669840Z",
+      "checked_at": "2026-12-10T05:45:15.488733Z",
       "status": "success",
-      "last_success_at": "2026-12-09T14:58:16.669840Z",
+      "last_success_at": "2026-12-10T05:45:15.488733Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-09T14:58:16.669840Z",
+      "checked_at": "2026-12-10T05:45:15.488733Z",
       "status": "success",
-      "last_success_at": "2026-12-09T14:58:16.669840Z",
+      "last_success_at": "2026-12-10T05:45:15.488733Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-09T14:58:16.669840Z",
+      "checked_at": "2026-12-10T05:45:15.488733Z",
       "status": "success",
-      "last_success_at": "2026-12-09T14:58:16.669840Z",
+      "last_success_at": "2026-12-10T05:45:15.488733Z",
       "error": null,
       "article_count": 0
     }
