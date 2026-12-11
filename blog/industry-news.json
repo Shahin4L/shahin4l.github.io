@@ -1,11 +1,61 @@
 {
   "version": 1,
-  "checked_at": "2026-12-10T05:45:15.488733Z",
-  "last_success_at": "2026-12-10T05:45:15.488733Z",
-  "last_changed_at": "2026-12-10T05:45:15.488733Z",
+  "checked_at": "2026-12-11T12:04:32.132212Z",
+  "last_success_at": "2026-12-11T12:04:32.132212Z",
+  "last_changed_at": "2026-12-11T12:04:32.132212Z",
   "status": "complete",
-  "new_count": 4,
+  "new_count": 5,
   "articles": [
+    {
+      "title": "PepsiCo puts food, beverage supply chain combination on ice",
+      "url": "https://supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
+      "published_at": "2026-12-10T21:30:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-11T12:04:32.132212Z"
+    },
+    {
+      "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
+      "url": "https://supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
+      "published_at": "2026-12-10T18:58:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-11T12:04:32.132212Z"
+    },
+    {
+      "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
+      "url": "https://supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
+      "published_at": "2026-12-10T15:29:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-11T12:04:32.132212Z"
+    },
+    {
+      "title": "Amazon tests robots in Texas that can assist delivery drivers",
+      "url": "https://supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/",
+      "published_at": "2026-12-10T15:17:01Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-11T12:04:32.132212Z"
+    },
+    {
+      "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
+      "url": "https://supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
+      "published_at": "2026-12-10T12:16:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-11T12:04:32.132212Z"
+    },
     {
       "title": "How to Future-Proof Careers in the Age of AI",
       "url": "https://spectrum.ieee.org/future-proof-careers-ai",
@@ -47,16 +97,6 @@
       "first_seen_at": "2026-12-09T14:58:16.669840Z"
     },
     {
-      "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
-      "url": "https://supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
-      "published_at": "2026-12-09T14:38:51Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-09T14:58:16.669840Z"
-    },
-    {
       "title": "New Data Center Demos an Energy-Saving Mode",
       "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
       "published_at": "2026-12-09T14:00:01Z",
@@ -67,16 +107,6 @@
       "first_seen_at": "2026-12-09T14:58:16.669840Z"
     },
     {
-      "title": "American Outdoor Brands prices tariffs into new products",
-      "url": "https://supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
-      "published_at": "2026-12-09T12:08:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-10T05:45:15.488733Z"
-    },
-    {
       "title": "Standardized Work for AI Coaching: What a SKILL.md File Is and How to Use It",
       "url": "https://lean.org/the-lean-post/articles/standardized-work-for-ai-coaching-what-a-skill-md-file-is-and-how-to-use-it/",
       "published_at": "2026-12-09T10:00:00Z",
@@ -84,36 +114,6 @@
       "source_id": "lean-enterprise",
       "source": "Lean Enterprise Institute",
       "topic": "operations",
-      "first_seen_at": "2026-12-09T14:58:16.669840Z"
-    },
-    {
-      "title": "Dollar General’s SKU cuts hit 1,600",
-      "url": "https://supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
-      "published_at": "2026-12-08T17:26:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-09T14:58:16.669840Z"
-    },
-    {
-      "title": "NMFTA evaluates potential mixed-freight rule update",
-      "url": "https://supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
-      "published_at": "2026-12-08T15:14:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-09T14:58:16.669840Z"
-    },
-    {
-      "title": "5 trends shaping today’s restaurant supply chains",
-      "url": "https://supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
-      "published_at": "2026-12-08T15:00:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
       "first_seen_at": "2026-12-09T14:58:16.669840Z"
     },
     {
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-10T05:45:15.488733Z",
+      "checked_at": "2026-12-11T12:04:32.132212Z",
       "status": "success",
-      "last_success_at": "2026-12-10T05:45:15.488733Z",
+      "last_success_at": "2026-12-11T12:04:32.132212Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-10T05:45:15.488733Z",
+      "checked_at": "2026-12-11T12:04:32.132212Z",
       "status": "success",
-      "last_success_at": "2026-12-10T05:45:15.488733Z",
+      "last_success_at": "2026-12-11T12:04:32.132212Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-10T05:45:15.488733Z",
+      "checked_at": "2026-12-11T12:04:32.132212Z",
       "status": "success",
-      "last_success_at": "2026-12-10T05:45:15.488733Z",
+      "last_success_at": "2026-12-11T12:04:32.132212Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-10T05:45:15.488733Z",
+      "checked_at": "2026-12-11T12:04:32.132212Z",
       "status": "success",
-      "last_success_at": "2026-12-10T05:45:15.488733Z",
+      "last_success_at": "2026-12-11T12:04:32.132212Z",
       "error": null,
       "article_count": 0
     }
