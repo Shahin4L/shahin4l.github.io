@@ -1,11 +1,41 @@
 {
   "version": 1,
-  "checked_at": "2026-12-13T10:00:35.163335Z",
-  "last_success_at": "2026-12-13T10:00:35.163335Z",
-  "last_changed_at": "2026-12-12T05:55:19.692979Z",
+  "checked_at": "2026-12-14T17:33:52.709025Z",
+  "last_success_at": "2026-12-14T17:33:52.709025Z",
+  "last_changed_at": "2026-12-14T17:33:52.709025Z",
   "status": "partial",
-  "new_count": 0,
+  "new_count": 3,
   "articles": [
+    {
+      "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain",
+      "url": "https://supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/",
+      "published_at": "2026-12-14T15:03:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-14T17:33:52.709025Z"
+    },
+    {
+      "title": "Toyota’s New Kanri: Learn from the Move, Not the Model",
+      "url": "https://lean.org/the-lean-post/articles/toyotas-new-kanri-learn-from-the-move-not-the-model/",
+      "published_at": "2026-12-14T12:56:32Z",
+      "date_kind": "published",
+      "source_id": "lean-enterprise",
+      "source": "Lean Enterprise Institute",
+      "topic": "operations",
+      "first_seen_at": "2026-12-14T17:33:52.709025Z"
+    },
+    {
+      "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
+      "url": "https://supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
+      "published_at": "2026-12-14T10:00:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-14T17:33:52.709025Z"
+    },
     {
       "title": "Gofo restricts heavier package entry amid peak season volume surge",
       "url": "https://supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
@@ -84,26 +114,6 @@
       "source_id": "supply-chain-dive",
       "source": "Supply Chain Dive",
       "topic": "supply-chain",
-      "first_seen_at": "2026-12-11T12:04:32.132212Z"
-    },
-    {
-      "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
-      "url": "https://supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
-      "published_at": "2026-12-10T15:29:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-11T12:04:32.132212Z"
-    },
-    {
-      "title": "Amazon tests robots in Texas that can assist delivery drivers",
-      "url": "https://supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/",
-      "published_at": "2026-12-10T15:17:01Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
       "first_seen_at": "2026-12-11T12:04:32.132212Z"
     },
     {
@@ -235,16 +245,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-11-20T04:43:07.091105Z"
-    },
-    {
-      "title": "Growing Fast? Your Management System Needs to Keep Up",
-      "url": "https://lean.org/the-lean-post/articles/growing-fast-your-management-system-needs-to-keep-up/",
-      "published_at": "2026-11-17T10:00:00Z",
-      "date_kind": "published",
-      "source_id": "lean-enterprise",
-      "source": "Lean Enterprise Institute",
-      "topic": "operations",
-      "first_seen_at": "2026-11-18T03:04:56.659961Z"
     }
   ],
   "sources": [
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-13T10:00:35.163335Z",
+      "checked_at": "2026-12-14T17:33:52.709025Z",
       "status": "success",
-      "last_success_at": "2026-12-13T10:00:35.163335Z",
+      "last_success_at": "2026-12-14T17:33:52.709025Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-13T10:00:35.163335Z",
+      "checked_at": "2026-12-14T17:33:52.709025Z",
       "status": "success",
-      "last_success_at": "2026-12-13T10:00:35.163335Z",
+      "last_success_at": "2026-12-14T17:33:52.709025Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-13T10:00:35.163335Z",
+      "checked_at": "2026-12-14T17:33:52.709025Z",
       "status": "success",
-      "last_success_at": "2026-12-13T10:00:35.163335Z",
+      "last_success_at": "2026-12-14T17:33:52.709025Z",
       "error": null,
       "article_count": 8
     },
@@ -286,7 +286,7 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-13T10:00:35.163335Z",
+      "checked_at": "2026-12-14T17:33:52.709025Z",
       "status": "failed",
       "last_success_at": "2026-12-12T05:55:19.692979Z",
       "error": "feed_unavailable",
