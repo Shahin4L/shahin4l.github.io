@@ -1,11 +1,41 @@
 {
   "version": 1,
-  "checked_at": "2026-12-17T13:18:24.395145Z",
-  "last_success_at": "2026-12-17T13:18:24.395145Z",
-  "last_changed_at": "2026-12-17T13:18:24.395145Z",
-  "status": "partial",
-  "new_count": 1,
+  "checked_at": "2026-12-18T09:44:57.688544Z",
+  "last_success_at": "2026-12-18T09:44:57.688544Z",
+  "last_changed_at": "2026-12-18T09:44:57.688544Z",
+  "status": "complete",
+  "new_count": 3,
   "articles": [
+    {
+      "title": "New York City passes bill tightening oversight on Amazon delivery model",
+      "url": "https://supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
+      "published_at": "2026-12-17T21:29:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-18T09:44:57.688544Z"
+    },
+    {
+      "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
+      "url": "https://supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
+      "published_at": "2026-12-17T14:41:41Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-18T09:44:57.688544Z"
+    },
+    {
+      "title": "2026’s top supply chain executive hires",
+      "url": "https://supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/",
+      "published_at": "2026-12-17T12:48:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-18T09:44:57.688544Z"
+    },
     {
       "title": "The Concept Paper: The Most Powerful Product Development Tool You Probably Aren’t Using",
       "url": "https://lean.org/the-lean-post/articles/the-concept-paper-the-most-powerful-product-development-tool-you-probably-arent-using/",
@@ -77,16 +107,6 @@
       "first_seen_at": "2026-12-17T06:04:47.447815Z"
     },
     {
-      "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
-      "url": "https://supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/",
-      "published_at": "2026-12-16T12:10:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-17T06:04:47.447815Z"
-    },
-    {
       "title": "Managing on Purpose, 18 Months Later: Hoshin Kanri in Practice",
       "url": "https://lean.org/the-lean-post/articles/managing-on-purpose-18-months-later-hoshin-kanri-in-practice/",
       "published_at": "2026-12-15T18:16:14Z",
@@ -94,26 +114,6 @@
       "source_id": "lean-enterprise",
       "source": "Lean Enterprise Institute",
       "topic": "operations",
-      "first_seen_at": "2026-12-16T06:59:32.934388Z"
-    },
-    {
-      "title": "Toyota taps chief supply chain officer for North America",
-      "url": "https://supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267/",
-      "published_at": "2026-12-15T17:09:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-16T06:59:32.934388Z"
-    },
-    {
-      "title": "CBP eases upcoming import rule changes after stakeholder outcry",
-      "url": "https://supplychaindive.com/news/cbp-eases-upcoming-import-rule-changes-after-stakeholder-outcry/877220/",
-      "published_at": "2026-12-15T15:13:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
       "first_seen_at": "2026-12-16T06:59:32.934388Z"
     },
     {
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-17T13:18:24.395145Z",
+      "checked_at": "2026-12-18T09:44:57.688544Z",
       "status": "success",
-      "last_success_at": "2026-12-17T13:18:24.395145Z",
+      "last_success_at": "2026-12-18T09:44:57.688544Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-17T13:18:24.395145Z",
+      "checked_at": "2026-12-18T09:44:57.688544Z",
       "status": "success",
-      "last_success_at": "2026-12-17T13:18:24.395145Z",
+      "last_success_at": "2026-12-18T09:44:57.688544Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-17T13:18:24.395145Z",
+      "checked_at": "2026-12-18T09:44:57.688544Z",
       "status": "success",
-      "last_success_at": "2026-12-17T13:18:24.395145Z",
+      "last_success_at": "2026-12-18T09:44:57.688544Z",
       "error": null,
       "article_count": 8
     },
@@ -286,10 +286,10 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-17T13:18:24.395145Z",
-      "status": "failed",
-      "last_success_at": "2026-12-16T06:59:32.934388Z",
-      "error": "feed_unavailable",
+      "checked_at": "2026-12-18T09:44:57.688544Z",
+      "status": "success",
+      "last_success_at": "2026-12-18T09:44:57.688544Z",
+      "error": null,
       "article_count": 0
     }
   ]
