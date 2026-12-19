@@ -1,11 +1,61 @@
 {
   "version": 1,
-  "checked_at": "2026-12-18T09:44:57.688544Z",
-  "last_success_at": "2026-12-18T09:44:57.688544Z",
-  "last_changed_at": "2026-12-18T09:44:57.688544Z",
+  "checked_at": "2026-12-19T06:22:14.405461Z",
+  "last_success_at": "2026-12-19T06:22:14.405461Z",
+  "last_changed_at": "2026-12-19T06:22:14.405461Z",
   "status": "complete",
-  "new_count": 3,
+  "new_count": 5,
   "articles": [
+    {
+      "title": "Powering Progress With Renewable Energy",
+      "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+      "published_at": "2026-12-18T19:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-19T06:22:14.405461Z"
+    },
+    {
+      "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
+      "url": "https://supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
+      "published_at": "2026-12-18T16:35:25Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-19T06:22:14.405461Z"
+    },
+    {
+      "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+      "url": "https://supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
+      "published_at": "2026-12-18T15:41:33Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-19T06:22:14.405461Z"
+    },
+    {
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "published_at": "2026-12-18T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-19T06:22:14.405461Z"
+    },
+    {
+      "title": "Campbell’s freight costs pushed higher by truck driver shortage",
+      "url": "https://supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/",
+      "published_at": "2026-12-18T12:35:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-19T06:22:14.405461Z"
+    },
     {
       "title": "New York City passes bill tightening oversight on Amazon delivery model",
       "url": "https://supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
@@ -74,36 +124,6 @@
       "source_id": "ieee-spectrum",
       "source": "IEEE Spectrum",
       "topic": "engineering",
-      "first_seen_at": "2026-12-17T06:04:47.447815Z"
-    },
-    {
-      "title": "Stellantis reveals plans to periodically idle 11 North America plants in Q1",
-      "url": "https://supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/",
-      "published_at": "2026-12-16T15:45:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-17T06:04:47.447815Z"
-    },
-    {
-      "title": "FedEx’s peak season operations receive a helping hand from robots",
-      "url": "https://supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
-      "published_at": "2026-12-16T15:27:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-17T06:04:47.447815Z"
-    },
-    {
-      "title": "How a mindset shift helped Walgreens refine its micro-fulfillment strategy",
-      "url": "https://supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439/",
-      "published_at": "2026-12-16T15:26:52Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
       "first_seen_at": "2026-12-17T06:04:47.447815Z"
     },
     {
@@ -177,16 +197,6 @@
       "first_seen_at": "2026-12-10T05:45:15.488733Z"
     },
     {
-      "title": "New Data Center Demos an Energy-Saving Mode",
-      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-      "published_at": "2026-12-09T14:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-09T14:58:16.669840Z"
-    },
-    {
       "title": "Standardized Work for AI Coaching: What a SKILL.md File Is and How to Use It",
       "url": "https://lean.org/the-lean-post/articles/standardized-work-for-ai-coaching-what-a-skill-md-file-is-and-how-to-use-it/",
       "published_at": "2026-12-09T10:00:00Z",
@@ -195,16 +205,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-12-09T14:58:16.669840Z"
-    },
-    {
-      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
-      "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
-      "published_at": "2026-12-07T19:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-08T03:35:06.840216Z"
     },
     {
       "title": "What’s Missing in Your Lean Management System?",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-18T09:44:57.688544Z",
+      "checked_at": "2026-12-19T06:22:14.405461Z",
       "status": "success",
-      "last_success_at": "2026-12-18T09:44:57.688544Z",
+      "last_success_at": "2026-12-19T06:22:14.405461Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-18T09:44:57.688544Z",
+      "checked_at": "2026-12-19T06:22:14.405461Z",
       "status": "success",
-      "last_success_at": "2026-12-18T09:44:57.688544Z",
+      "last_success_at": "2026-12-19T06:22:14.405461Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-18T09:44:57.688544Z",
+      "checked_at": "2026-12-19T06:22:14.405461Z",
       "status": "success",
-      "last_success_at": "2026-12-18T09:44:57.688544Z",
+      "last_success_at": "2026-12-19T06:22:14.405461Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-18T09:44:57.688544Z",
+      "checked_at": "2026-12-19T06:22:14.405461Z",
       "status": "success",
-      "last_success_at": "2026-12-18T09:44:57.688544Z",
+      "last_success_at": "2026-12-19T06:22:14.405461Z",
       "error": null,
       "article_count": 0
     }
