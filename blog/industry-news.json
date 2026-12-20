@@ -1,11 +1,21 @@
 {
   "version": 1,
-  "checked_at": "2026-12-19T06:22:14.405461Z",
-  "last_success_at": "2026-12-19T06:22:14.405461Z",
-  "last_changed_at": "2026-12-19T06:22:14.405461Z",
-  "status": "complete",
-  "new_count": 5,
+  "checked_at": "2026-12-20T06:29:06.430875Z",
+  "last_success_at": "2026-12-20T06:29:06.430875Z",
+  "last_changed_at": "2026-12-20T06:29:06.430875Z",
+  "status": "partial",
+  "new_count": 1,
   "articles": [
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "published_at": "2026-12-19T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-20T06:29:06.430875Z"
+    },
     {
       "title": "Powering Progress With Renewable Energy",
       "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
@@ -187,16 +197,6 @@
       "first_seen_at": "2026-12-12T05:55:19.692979Z"
     },
     {
-      "title": "How to Future-Proof Careers in the Age of AI",
-      "url": "https://spectrum.ieee.org/future-proof-careers-ai",
-      "published_at": "2026-12-09T19:00:02Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-10T05:45:15.488733Z"
-    },
-    {
       "title": "Standardized Work for AI Coaching: What a SKILL.md File Is and How to Use It",
       "url": "https://lean.org/the-lean-post/articles/standardized-work-for-ai-coaching-what-a-skill-md-file-is-and-how-to-use-it/",
       "published_at": "2026-12-09T10:00:00Z",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-19T06:22:14.405461Z",
+      "checked_at": "2026-12-20T06:29:06.430875Z",
       "status": "success",
-      "last_success_at": "2026-12-19T06:22:14.405461Z",
+      "last_success_at": "2026-12-20T06:29:06.430875Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-19T06:22:14.405461Z",
+      "checked_at": "2026-12-20T06:29:06.430875Z",
       "status": "success",
-      "last_success_at": "2026-12-19T06:22:14.405461Z",
+      "last_success_at": "2026-12-20T06:29:06.430875Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-19T06:22:14.405461Z",
+      "checked_at": "2026-12-20T06:29:06.430875Z",
       "status": "success",
-      "last_success_at": "2026-12-19T06:22:14.405461Z",
+      "last_success_at": "2026-12-20T06:29:06.430875Z",
       "error": null,
       "article_count": 8
     },
@@ -286,10 +286,10 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-19T06:22:14.405461Z",
-      "status": "success",
+      "checked_at": "2026-12-20T06:29:06.430875Z",
+      "status": "failed",
       "last_success_at": "2026-12-19T06:22:14.405461Z",
-      "error": null,
+      "error": "feed_unavailable",
       "article_count": 0
     }
   ]
