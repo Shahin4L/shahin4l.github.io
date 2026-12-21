@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "checked_at": "2026-12-20T13:28:05.024377Z",
-  "last_success_at": "2026-12-20T13:28:05.024377Z",
+  "checked_at": "2026-12-21T09:10:05.851945Z",
+  "last_success_at": "2026-12-21T09:10:05.851945Z",
   "last_changed_at": "2026-12-20T06:29:06.430875Z",
-  "status": "partial",
+  "status": "complete",
   "new_count": 0,
   "articles": [
     {
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-20T13:28:05.024377Z",
+      "checked_at": "2026-12-21T09:10:05.851945Z",
       "status": "success",
-      "last_success_at": "2026-12-20T13:28:05.024377Z",
+      "last_success_at": "2026-12-21T09:10:05.851945Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-20T13:28:05.024377Z",
+      "checked_at": "2026-12-21T09:10:05.851945Z",
       "status": "success",
-      "last_success_at": "2026-12-20T13:28:05.024377Z",
+      "last_success_at": "2026-12-21T09:10:05.851945Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-20T13:28:05.024377Z",
+      "checked_at": "2026-12-21T09:10:05.851945Z",
       "status": "success",
-      "last_success_at": "2026-12-20T13:28:05.024377Z",
+      "last_success_at": "2026-12-21T09:10:05.851945Z",
       "error": null,
       "article_count": 8
     },
@@ -286,10 +286,10 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-20T13:28:05.024377Z",
-      "status": "failed",
-      "last_success_at": "2026-12-19T06:22:14.405461Z",
-      "error": "feed_unavailable",
+      "checked_at": "2026-12-21T09:10:05.851945Z",
+      "status": "success",
+      "last_success_at": "2026-12-21T09:10:05.851945Z",
+      "error": null,
       "article_count": 0
     }
   ]
