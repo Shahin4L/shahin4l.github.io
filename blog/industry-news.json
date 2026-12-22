@@ -1,11 +1,91 @@
 {
   "version": 1,
-  "checked_at": "2026-12-21T09:10:05.851945Z",
-  "last_success_at": "2026-12-21T09:10:05.851945Z",
-  "last_changed_at": "2026-12-20T06:29:06.430875Z",
+  "checked_at": "2026-12-22T09:02:05.392368Z",
+  "last_success_at": "2026-12-22T09:02:05.392368Z",
+  "last_changed_at": "2026-12-22T09:02:05.392368Z",
   "status": "complete",
-  "new_count": 0,
+  "new_count": 8,
   "articles": [
+    {
+      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+      "url": "https://spectrum.ieee.org/career",
+      "published_at": "2026-12-21T19:00:02Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-22T09:02:05.392368Z"
+    },
+    {
+      "title": "Chipotle deploys AI forecast tool, creates AI exec role",
+      "url": "https://supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
+      "published_at": "2026-12-21T16:05:20Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-22T09:02:05.392368Z"
+    },
+    {
+      "title": "UNFI brings full-case automation online at Illinois site",
+      "url": "https://supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+      "published_at": "2026-12-21T15:15:31Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-22T09:02:05.392368Z"
+    },
+    {
+      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+      "url": "https://spectrum.ieee.org/chinese-memory-industry",
+      "published_at": "2026-12-21T15:00:02Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-22T09:02:05.392368Z"
+    },
+    {
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "published_at": "2026-12-21T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-22T09:02:05.392368Z"
+    },
+    {
+      "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
+      "url": "https://supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/",
+      "published_at": "2026-12-21T12:51:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-22T09:02:05.392368Z"
+    },
+    {
+      "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week",
+      "url": "https://supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
+      "published_at": "2026-12-21T12:32:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-22T09:02:05.392368Z"
+    },
+    {
+      "title": "Hoshin Kanri How-Tos",
+      "url": "https://lean.org/the-lean-post/articles/hoshin-kanri-how-tos/",
+      "published_at": "2026-12-21T10:29:00Z",
+      "date_kind": "published",
+      "source_id": "lean-enterprise",
+      "source": "Lean Enterprise Institute",
+      "topic": "operations",
+      "first_seen_at": "2026-12-22T09:02:05.392368Z"
+    },
     {
       "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
       "url": "https://spectrum.ieee.org/california-deepfake-law",
@@ -77,26 +157,6 @@
       "first_seen_at": "2026-12-18T09:44:57.688544Z"
     },
     {
-      "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
-      "url": "https://supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
-      "published_at": "2026-12-17T14:41:41Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-18T09:44:57.688544Z"
-    },
-    {
-      "title": "2026’s top supply chain executive hires",
-      "url": "https://supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/",
-      "published_at": "2026-12-17T12:48:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-18T09:44:57.688544Z"
-    },
-    {
       "title": "The Concept Paper: The Most Powerful Product Development Tool You Probably Aren’t Using",
       "url": "https://lean.org/the-lean-post/articles/the-concept-paper-the-most-powerful-product-development-tool-you-probably-arent-using/",
       "published_at": "2026-12-17T10:06:00Z",
@@ -105,26 +165,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-12-17T13:18:24.395145Z"
-    },
-    {
-      "title": "UniUni halts US pickups in thick of peak season",
-      "url": "https://supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/",
-      "published_at": "2026-12-16T21:30:22Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-17T06:04:47.447815Z"
-    },
-    {
-      "title": "Air cargo spot rates spike 32% YoY in November",
-      "url": "https://supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
-      "published_at": "2026-12-16T20:49:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-17T06:04:47.447815Z"
     },
     {
       "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
@@ -157,16 +197,6 @@
       "first_seen_at": "2026-12-15T14:01:56.629736Z"
     },
     {
-      "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
-      "url": "https://spectrum.ieee.org/tryengineering-at-20",
-      "published_at": "2026-12-14T19:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-15T14:01:56.629736Z"
-    },
-    {
       "title": "Toyota’s New Kanri: Learn from the Move, Not the Model",
       "url": "https://lean.org/the-lean-post/articles/toyotas-new-kanri-learn-from-the-move-not-the-model/",
       "published_at": "2026-12-14T12:56:32Z",
@@ -175,26 +205,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-12-14T17:33:52.709025Z"
-    },
-    {
-      "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-      "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-      "published_at": "2026-12-11T19:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-12T05:55:19.692979Z"
-    },
-    {
-      "title": "Humans Have Rights. Machines Do Not.",
-      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "published_at": "2026-12-11T13:06:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-12T05:55:19.692979Z"
     },
     {
       "title": "Standardized Work for AI Coaching: What a SKILL.md File Is and How to Use It",
@@ -235,16 +245,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-12-04T10:17:44.487830Z"
-    },
-    {
-      "title": "Paving the Cow Paths at Machine Speed",
-      "url": "https://lean.org/the-lean-post/articles/paving-the-cow-paths-at-machine-speed/",
-      "published_at": "2026-11-25T11:00:00Z",
-      "date_kind": "published",
-      "source_id": "lean-enterprise",
-      "source": "Lean Enterprise Institute",
-      "topic": "operations",
-      "first_seen_at": "2026-11-25T13:04:17.812761Z"
     }
   ],
   "sources": [
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-21T09:10:05.851945Z",
+      "checked_at": "2026-12-22T09:02:05.392368Z",
       "status": "success",
-      "last_success_at": "2026-12-21T09:10:05.851945Z",
+      "last_success_at": "2026-12-22T09:02:05.392368Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-21T09:10:05.851945Z",
+      "checked_at": "2026-12-22T09:02:05.392368Z",
       "status": "success",
-      "last_success_at": "2026-12-21T09:10:05.851945Z",
+      "last_success_at": "2026-12-22T09:02:05.392368Z",
       "error": null,
       "article_count": 8
     },
@@ -275,9 +275,9 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-21T09:10:05.851945Z",
+      "checked_at": "2026-12-22T09:02:05.392368Z",
       "status": "success",
-      "last_success_at": "2026-12-21T09:10:05.851945Z",
+      "last_success_at": "2026-12-22T09:02:05.392368Z",
       "error": null,
       "article_count": 8
     },
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-21T09:10:05.851945Z",
+      "checked_at": "2026-12-22T09:02:05.392368Z",
       "status": "success",
-      "last_success_at": "2026-12-21T09:10:05.851945Z",
+      "last_success_at": "2026-12-22T09:02:05.392368Z",
       "error": null,
       "article_count": 0
     }
