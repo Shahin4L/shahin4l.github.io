@@ -1,11 +1,81 @@
 {
   "version": 1,
-  "checked_at": "2026-12-23T10:16:10.813552Z",
-  "last_success_at": "2026-12-23T10:16:10.813552Z",
-  "last_changed_at": "2026-12-23T10:16:10.813552Z",
-  "status": "complete",
+  "checked_at": "2026-12-24T03:22:46.007739Z",
+  "last_success_at": "2026-12-24T03:22:46.007739Z",
+  "last_changed_at": "2026-12-24T03:22:46.007739Z",
+  "status": "partial",
   "new_count": 7,
   "articles": [
+    {
+      "title": "US, China extend trade truce by six months as talks continue",
+      "url": "https://supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+      "published_at": "2026-12-23T21:19:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-24T03:22:46.007739Z"
+    },
+    {
+      "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+      "url": "https://supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+      "published_at": "2026-12-23T18:56:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-24T03:22:46.007739Z"
+    },
+    {
+      "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
+      "url": "https://supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
+      "published_at": "2026-12-23T18:02:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-24T03:22:46.007739Z"
+    },
+    {
+      "title": "Court paves path for $30B of additional tariff refunds",
+      "url": "https://supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+      "published_at": "2026-12-23T15:29:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-24T03:22:46.007739Z"
+    },
+    {
+      "title": "Walmart touts last-minute holiday delivery options",
+      "url": "https://supplychaindive.com/news/walmart-touts-last-minute-holiday-delivery-options/886548/",
+      "published_at": "2026-12-23T15:05:41Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "logistics",
+      "first_seen_at": "2026-12-24T03:22:46.007739Z"
+    },
+    {
+      "title": "Guarding the Planet from Solar Storms",
+      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "published_at": "2026-12-23T14:00:01Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-24T03:22:46.007739Z"
+    },
+    {
+      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+      "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+      "published_at": "2026-12-23T12:17:45Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-24T03:22:46.007739Z"
+    },
     {
       "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
       "url": "https://supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
@@ -37,26 +107,6 @@
       "first_seen_at": "2026-12-23T10:16:10.813552Z"
     },
     {
-      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
-      "url": "https://supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
-      "published_at": "2026-12-22T15:20:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-23T10:16:10.813552Z"
-    },
-    {
-      "title": "Port of Los Angeles: Cargo momentum expected through February",
-      "url": "https://supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/",
-      "published_at": "2026-12-22T15:12:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-23T10:16:10.813552Z"
-    },
-    {
       "title": "AI’s Next New Thing Could Be an Old Idea",
       "url": "https://spectrum.ieee.org/recurrent-neural-network",
       "published_at": "2026-12-22T14:00:01Z",
@@ -67,16 +117,6 @@
       "first_seen_at": "2026-12-23T10:16:10.813552Z"
     },
     {
-      "title": "DHL Supply Chain ramps up robot use during peak season",
-      "url": "https://supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
-      "published_at": "2026-12-22T14:00:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-23T10:16:10.813552Z"
-    },
-    {
       "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
       "url": "https://spectrum.ieee.org/career",
       "published_at": "2026-12-21T19:00:02Z",
@@ -84,26 +124,6 @@
       "source_id": "ieee-spectrum",
       "source": "IEEE Spectrum",
       "topic": "engineering",
-      "first_seen_at": "2026-12-22T09:02:05.392368Z"
-    },
-    {
-      "title": "Chipotle deploys AI forecast tool, creates AI exec role",
-      "url": "https://supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
-      "published_at": "2026-12-21T16:05:20Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-22T09:02:05.392368Z"
-    },
-    {
-      "title": "UNFI brings full-case automation online at Illinois site",
-      "url": "https://supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
-      "published_at": "2026-12-21T15:15:31Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
       "first_seen_at": "2026-12-22T09:02:05.392368Z"
     },
     {
@@ -157,16 +177,6 @@
       "first_seen_at": "2026-12-19T06:22:14.405461Z"
     },
     {
-      "title": "Why Tonga Is Betting on Underwater Volcano Power",
-      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-      "published_at": "2026-12-18T14:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-19T06:22:14.405461Z"
-    },
-    {
       "title": "The Concept Paper: The Most Powerful Product Development Tool You Probably Aren’t Using",
       "url": "https://lean.org/the-lean-post/articles/the-concept-paper-the-most-powerful-product-development-tool-you-probably-arent-using/",
       "published_at": "2026-12-17T10:06:00Z",
@@ -175,16 +185,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-12-17T13:18:24.395145Z"
-    },
-    {
-      "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
-      "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
-      "published_at": "2026-12-16T19:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-17T06:04:47.447815Z"
     },
     {
       "title": "Managing on Purpose, 18 Months Later: Hoshin Kanri in Practice",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-23T10:16:10.813552Z",
+      "checked_at": "2026-12-24T03:22:46.007739Z",
       "status": "success",
-      "last_success_at": "2026-12-23T10:16:10.813552Z",
+      "last_success_at": "2026-12-24T03:22:46.007739Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-23T10:16:10.813552Z",
+      "checked_at": "2026-12-24T03:22:46.007739Z",
       "status": "success",
-      "last_success_at": "2026-12-23T10:16:10.813552Z",
+      "last_success_at": "2026-12-24T03:22:46.007739Z",
       "error": null,
       "article_count": 8
     },
@@ -275,10 +275,10 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-23T10:16:10.813552Z",
-      "status": "success",
+      "checked_at": "2026-12-24T03:22:46.007739Z",
+      "status": "failed",
       "last_success_at": "2026-12-23T10:16:10.813552Z",
-      "error": null,
+      "error": "http_401",
       "article_count": 8
     },
     {
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-23T10:16:10.813552Z",
+      "checked_at": "2026-12-24T03:22:46.007739Z",
       "status": "success",
-      "last_success_at": "2026-12-23T10:16:10.813552Z",
+      "last_success_at": "2026-12-24T03:22:46.007739Z",
       "error": null,
       "article_count": 0
     }
