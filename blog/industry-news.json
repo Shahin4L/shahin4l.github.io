@@ -1,11 +1,21 @@
 {
   "version": 1,
-  "checked_at": "2026-12-25T14:03:05.313784Z",
-  "last_success_at": "2026-12-25T14:03:05.313784Z",
-  "last_changed_at": "2026-12-25T06:15:46.523663Z",
+  "checked_at": "2026-12-26T06:03:34.833332Z",
+  "last_success_at": "2026-12-26T06:03:34.833332Z",
+  "last_changed_at": "2026-12-26T06:03:34.833332Z",
   "status": "partial",
-  "new_count": 0,
+  "new_count": 1,
   "articles": [
+    {
+      "title": "IEEE Commemorates 150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "published_at": "2026-12-24T19:00:03Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-26T06:03:34.833332Z"
+    },
     {
       "title": "Humanoid Robots Take a Step Back From Legs",
       "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
@@ -167,16 +177,6 @@
       "first_seen_at": "2026-12-22T09:02:05.392368Z"
     },
     {
-      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-      "url": "https://spectrum.ieee.org/california-deepfake-law",
-      "published_at": "2026-12-19T14:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-20T06:29:06.430875Z"
-    },
-    {
       "title": "The Concept Paper: The Most Powerful Product Development Tool You Probably Aren’t Using",
       "url": "https://lean.org/the-lean-post/articles/the-concept-paper-the-most-powerful-product-development-tool-you-probably-arent-using/",
       "published_at": "2026-12-17T10:06:00Z",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-25T14:03:05.313784Z",
+      "checked_at": "2026-12-26T06:03:34.833332Z",
       "status": "success",
-      "last_success_at": "2026-12-25T14:03:05.313784Z",
+      "last_success_at": "2026-12-26T06:03:34.833332Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-25T14:03:05.313784Z",
+      "checked_at": "2026-12-26T06:03:34.833332Z",
       "status": "success",
-      "last_success_at": "2026-12-25T14:03:05.313784Z",
+      "last_success_at": "2026-12-26T06:03:34.833332Z",
       "error": null,
       "article_count": 8
     },
@@ -275,7 +275,7 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-25T14:03:05.313784Z",
+      "checked_at": "2026-12-26T06:03:34.833332Z",
       "status": "failed",
       "last_success_at": "2026-12-23T10:16:10.813552Z",
       "error": "http_401",
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-25T14:03:05.313784Z",
+      "checked_at": "2026-12-26T06:03:34.833332Z",
       "status": "success",
-      "last_success_at": "2026-12-25T14:03:05.313784Z",
+      "last_success_at": "2026-12-26T06:03:34.833332Z",
       "error": null,
       "article_count": 0
     }
