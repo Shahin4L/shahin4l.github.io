@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checked_at": "2026-12-27T17:24:24.347285Z",
-  "last_success_at": "2026-12-27T17:24:24.347285Z",
+  "checked_at": "2026-12-28T11:42:17.224875Z",
+  "last_success_at": "2026-12-28T11:42:17.224875Z",
   "last_changed_at": "2026-12-27T17:24:24.347285Z",
   "status": "partial",
-  "new_count": 1,
+  "new_count": 0,
   "articles": [
     {
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-27T17:24:24.347285Z",
+      "checked_at": "2026-12-28T11:42:17.224875Z",
       "status": "success",
-      "last_success_at": "2026-12-27T17:24:24.347285Z",
+      "last_success_at": "2026-12-28T11:42:17.224875Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-27T17:24:24.347285Z",
+      "checked_at": "2026-12-28T11:42:17.224875Z",
       "status": "success",
-      "last_success_at": "2026-12-27T17:24:24.347285Z",
+      "last_success_at": "2026-12-28T11:42:17.224875Z",
       "error": null,
       "article_count": 8
     },
@@ -275,7 +275,7 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-27T17:24:24.347285Z",
+      "checked_at": "2026-12-28T11:42:17.224875Z",
       "status": "failed",
       "last_success_at": "2026-12-23T10:16:10.813552Z",
       "error": "http_401",
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-27T17:24:24.347285Z",
+      "checked_at": "2026-12-28T11:42:17.224875Z",
       "status": "success",
-      "last_success_at": "2026-12-27T17:24:24.347285Z",
+      "last_success_at": "2026-12-28T11:42:17.224875Z",
       "error": null,
       "article_count": 0
     }
