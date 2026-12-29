@@ -1,11 +1,31 @@
 {
   "version": 1,
-  "checked_at": "2026-12-28T11:42:17.224875Z",
-  "last_success_at": "2026-12-28T11:42:17.224875Z",
-  "last_changed_at": "2026-12-27T17:24:24.347285Z",
+  "checked_at": "2026-12-29T04:39:55.249954Z",
+  "last_success_at": "2026-12-29T04:39:55.249954Z",
+  "last_changed_at": "2026-12-29T04:39:55.249954Z",
   "status": "partial",
-  "new_count": 0,
+  "new_count": 2,
   "articles": [
+    {
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "published_at": "2026-12-28T15:00:03Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-29T04:39:55.249954Z"
+    },
+    {
+      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+      "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+      "published_at": "2026-12-27T15:00:02Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-29T04:39:55.249954Z"
+    },
     {
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
       "url": "https://spectrum.ieee.org/analog-ai-chips",
@@ -147,26 +167,6 @@
       "first_seen_at": "2026-12-23T10:16:10.813552Z"
     },
     {
-      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
-      "url": "https://spectrum.ieee.org/career",
-      "published_at": "2026-12-21T19:00:02Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-22T09:02:05.392368Z"
-    },
-    {
-      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
-      "url": "https://spectrum.ieee.org/chinese-memory-industry",
-      "published_at": "2026-12-21T15:00:02Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-22T09:02:05.392368Z"
-    },
-    {
       "title": "Hoshin Kanri How-Tos",
       "url": "https://lean.org/the-lean-post/articles/hoshin-kanri-how-tos/",
       "published_at": "2026-12-21T10:29:00Z",
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-28T11:42:17.224875Z",
+      "checked_at": "2026-12-29T04:39:55.249954Z",
       "status": "success",
-      "last_success_at": "2026-12-28T11:42:17.224875Z",
+      "last_success_at": "2026-12-29T04:39:55.249954Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-28T11:42:17.224875Z",
+      "checked_at": "2026-12-29T04:39:55.249954Z",
       "status": "success",
-      "last_success_at": "2026-12-28T11:42:17.224875Z",
+      "last_success_at": "2026-12-29T04:39:55.249954Z",
       "error": null,
       "article_count": 8
     },
@@ -275,7 +275,7 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-28T11:42:17.224875Z",
+      "checked_at": "2026-12-29T04:39:55.249954Z",
       "status": "failed",
       "last_success_at": "2026-12-23T10:16:10.813552Z",
       "error": "http_401",
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-28T11:42:17.224875Z",
+      "checked_at": "2026-12-29T04:39:55.249954Z",
       "status": "success",
-      "last_success_at": "2026-12-28T11:42:17.224875Z",
+      "last_success_at": "2026-12-29T04:39:55.249954Z",
       "error": null,
       "article_count": 0
     }
