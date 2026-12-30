@@ -1,11 +1,41 @@
 {
   "version": 1,
-  "checked_at": "2026-12-29T13:37:44.338712Z",
-  "last_success_at": "2026-12-29T13:37:44.338712Z",
-  "last_changed_at": "2026-12-29T04:39:55.249954Z",
+  "checked_at": "2026-12-30T09:26:04.615581Z",
+  "last_success_at": "2026-12-30T09:26:04.615581Z",
+  "last_changed_at": "2026-12-30T09:26:04.615581Z",
   "status": "partial",
-  "new_count": 0,
+  "new_count": 3,
   "articles": [
+    {
+      "title": "Teen Mentors Open the Door to STEM Research",
+      "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "published_at": "2026-12-29T19:00:03Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-30T09:26:04.615581Z"
+    },
+    {
+      "title": "UniUni winding down business, owes Gofo over $34M",
+      "url": "https://supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+      "published_at": "2026-12-29T18:06:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2026-12-30T09:26:04.615581Z"
+    },
+    {
+      "title": "Who Gets the Moon’s Radio Spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "published_at": "2026-12-29T15:00:03Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-30T09:26:04.615581Z"
+    },
     {
       "title": "Brain-Like Computing Is Coming to Consumers in 2027",
       "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
@@ -117,16 +147,6 @@
       "first_seen_at": "2026-12-24T03:22:46.007739Z"
     },
     {
-      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-      "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-      "published_at": "2026-12-23T12:17:45Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-24T03:22:46.007739Z"
-    },
-    {
       "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
       "url": "https://supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
       "published_at": "2026-12-22T20:52:00Z",
@@ -144,26 +164,6 @@
       "source_id": "supply-chain-dive",
       "source": "Supply Chain Dive",
       "topic": "supply-chain",
-      "first_seen_at": "2026-12-23T10:16:10.813552Z"
-    },
-    {
-      "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
-      "url": "https://supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
-      "published_at": "2026-12-22T15:49:37Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "logistics",
-      "first_seen_at": "2026-12-23T10:16:10.813552Z"
-    },
-    {
-      "title": "AI’s Next New Thing Could Be an Old Idea",
-      "url": "https://spectrum.ieee.org/recurrent-neural-network",
-      "published_at": "2026-12-22T14:00:01Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
       "first_seen_at": "2026-12-23T10:16:10.813552Z"
     },
     {
@@ -253,9 +253,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-29T13:37:44.338712Z",
+      "checked_at": "2026-12-30T09:26:04.615581Z",
       "status": "success",
-      "last_success_at": "2026-12-29T13:37:44.338712Z",
+      "last_success_at": "2026-12-30T09:26:04.615581Z",
       "error": null,
       "article_count": 8
     },
@@ -264,9 +264,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-29T13:37:44.338712Z",
+      "checked_at": "2026-12-30T09:26:04.615581Z",
       "status": "success",
-      "last_success_at": "2026-12-29T13:37:44.338712Z",
+      "last_success_at": "2026-12-30T09:26:04.615581Z",
       "error": null,
       "article_count": 8
     },
@@ -275,10 +275,10 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-29T13:37:44.338712Z",
+      "checked_at": "2026-12-30T09:26:04.615581Z",
       "status": "failed",
       "last_success_at": "2026-12-23T10:16:10.813552Z",
-      "error": "http_401",
+      "error": "http_404",
       "article_count": 8
     },
     {
@@ -286,9 +286,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-29T13:37:44.338712Z",
+      "checked_at": "2026-12-30T09:26:04.615581Z",
       "status": "success",
-      "last_success_at": "2026-12-29T13:37:44.338712Z",
+      "last_success_at": "2026-12-30T09:26:04.615581Z",
       "error": null,
       "article_count": 0
     }
