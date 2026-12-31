@@ -3,7 +3,7 @@ import {$,esc,t,lang,shell,language,api,rows,session,markdown,safeURL,formatDate
 import {splitGallery,joinGallery,preparePicture} from './article-gallery.js?v=1';
 import {mountEditor} from './portfolio-copy.js?v=publish-3';
 import {mountCollectionEditor} from './portfolio-collections.js?v=publish-3';
-import {mountProfileEditor} from './portfolio-profile.js?v=publish-3';
+import {mountProfileEditor} from './portfolio-profile.js?v=resume-fix-1';
 let noticeTimer;function notify(message){const el=$('#notice');el.textContent=message;el.hidden=false;clearTimeout(noticeTimer);if(!$('#dashboard').hidden)noticeTimer=setTimeout(()=>el.hidden=true,8000);}
 const PIN='portfolio_pinned_post_v1',isPublic=p=>p?.status==='published'&&p.published_at&&new Date(p.published_at)<=new Date();
 let pendingCover=null,coverVersion=0,checkingCover=false,postSaving=false,gallery=[],galleryBusy=false,galleryEpoch=0;

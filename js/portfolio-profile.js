@@ -27,7 +27,17 @@ function url(value,field){
 function valueFor(data,f){
  // Earlier versions used portrait for both pictures. Preserve that setting until edited separately.
  if(f.id==='hero'&&!Object.hasOwn(data,'hero'))return data.portrait||f.original;
- return data[f.id]||f.original;
+ const value=data[f.id]||f.original;
+ // A previously uploaded CV was renamed. Migrate its old stored URL without
+ // overriding any other custom resume selected in the admin dashboard.
+ if(f.id==='resume'&&value){
+  try{
+   const u=new URL(value,'https://shahin4l.github.io/');
+   if(['https://shahin4l.github.io','https://shahin4l.pages.dev'].includes(u.origin)&&
+      decodeURIComponent(u.pathname)==='/Shahin_Alam resume .pdf')return f.original;
+  }catch{}
+ }
+ return value;
 }
 async function get(){const r=await rows('site_content','select=value_en&key=eq.'+KEY);if(!r.length||!r[0].value_en)return {};try{return JSON.parse(r[0].value_en)||{};}catch{return {};}}
 export async function mountProfilePublic(){
