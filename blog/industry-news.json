@@ -1,11 +1,21 @@
 {
   "version": 1,
-  "checked_at": "2026-12-31T06:37:20.715332Z",
-  "last_success_at": "2026-12-31T06:37:20.715332Z",
-  "last_changed_at": "2026-12-31T06:37:20.715332Z",
+  "checked_at": "2026-12-31T15:22:06.483207Z",
+  "last_success_at": "2026-12-31T15:22:06.483207Z",
+  "last_changed_at": "2026-12-31T15:22:06.483207Z",
   "status": "partial",
   "new_count": 1,
   "articles": [
+    {
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "url": "https://spectrum.ieee.org/weird-times-in-tech",
+      "published_at": "2026-12-31T14:00:03Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-31T15:22:06.483207Z"
+    },
     {
       "title": "11 Engineering Milestones to Expect in 2027",
       "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
@@ -85,16 +95,6 @@
       "source": "IEEE Spectrum",
       "topic": "engineering",
       "first_seen_at": "2026-12-29T04:39:55.249954Z"
-    },
-    {
-      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-      "url": "https://spectrum.ieee.org/analog-ai-chips",
-      "published_at": "2026-12-26T15:00:02Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-27T17:24:24.347285Z"
     },
     {
       "title": "US, China extend trade truce by six months as talks continue",
@@ -225,16 +225,6 @@
       "source": "Lean Enterprise Institute",
       "topic": "operations",
       "first_seen_at": "2026-12-08T03:35:06.840216Z"
-    },
-    {
-      "title": "What our Beloved Dogs Can Teach Us about Improving Operations and Creating “Flow”",
-      "url": "https://lean.org/the-lean-post/articles/what-our-beloved-dogs-can-teach-us-about-improving-operations-and-creating-flow/",
-      "published_at": "2026-12-01T10:21:00Z",
-      "date_kind": "published",
-      "source_id": "lean-enterprise",
-      "source": "Lean Enterprise Institute",
-      "topic": "operations",
-      "first_seen_at": "2026-12-04T10:17:44.487830Z"
     }
   ],
   "sources": [
@@ -243,9 +233,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-31T06:37:20.715332Z",
+      "checked_at": "2026-12-31T15:22:06.483207Z",
       "status": "success",
-      "last_success_at": "2026-12-31T06:37:20.715332Z",
+      "last_success_at": "2026-12-31T15:22:06.483207Z",
       "error": null,
       "article_count": 8
     },
@@ -254,9 +244,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-31T06:37:20.715332Z",
+      "checked_at": "2026-12-31T15:22:06.483207Z",
       "status": "success",
-      "last_success_at": "2026-12-31T06:37:20.715332Z",
+      "last_success_at": "2026-12-31T15:22:06.483207Z",
       "error": null,
       "article_count": 8
     },
@@ -265,20 +255,20 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-31T06:37:20.715332Z",
+      "checked_at": "2026-12-31T15:22:06.483207Z",
       "status": "failed",
       "last_success_at": "2026-12-23T10:16:10.813552Z",
       "error": "http_404",
-      "article_count": 7
+      "article_count": 6
     },
     {
       "id": "mit-ctl",
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-31T06:37:20.715332Z",
+      "checked_at": "2026-12-31T15:22:06.483207Z",
       "status": "success",
-      "last_success_at": "2026-12-31T06:37:20.715332Z",
+      "last_success_at": "2026-12-31T15:22:06.483207Z",
       "error": null,
       "article_count": 0
     }
