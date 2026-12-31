@@ -1,11 +1,21 @@
 {
   "version": 1,
-  "checked_at": "2026-12-30T17:43:01.981954Z",
-  "last_success_at": "2026-12-30T17:43:01.981954Z",
-  "last_changed_at": "2026-12-30T17:43:01.981954Z",
+  "checked_at": "2026-12-31T06:37:20.715332Z",
+  "last_success_at": "2026-12-31T06:37:20.715332Z",
+  "last_changed_at": "2026-12-31T06:37:20.715332Z",
   "status": "partial",
-  "new_count": 2,
+  "new_count": 1,
   "articles": [
+    {
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "published_at": "2026-12-30T15:00:03Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2026-12-31T06:37:20.715332Z"
+    },
     {
       "title": "Top Tech 2027",
       "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
@@ -85,16 +95,6 @@
       "source": "IEEE Spectrum",
       "topic": "engineering",
       "first_seen_at": "2026-12-27T17:24:24.347285Z"
-    },
-    {
-      "title": "IEEE Commemorates 150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "published_at": "2026-12-24T19:00:03Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-26T06:03:34.833332Z"
     },
     {
       "title": "US, China extend trade truce by six months as talks continue",
@@ -243,9 +243,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-30T17:43:01.981954Z",
+      "checked_at": "2026-12-31T06:37:20.715332Z",
       "status": "success",
-      "last_success_at": "2026-12-30T17:43:01.981954Z",
+      "last_success_at": "2026-12-31T06:37:20.715332Z",
       "error": null,
       "article_count": 8
     },
@@ -254,9 +254,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-30T17:43:01.981954Z",
+      "checked_at": "2026-12-31T06:37:20.715332Z",
       "status": "success",
-      "last_success_at": "2026-12-30T17:43:01.981954Z",
+      "last_success_at": "2026-12-31T06:37:20.715332Z",
       "error": null,
       "article_count": 8
     },
@@ -265,7 +265,7 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-30T17:43:01.981954Z",
+      "checked_at": "2026-12-31T06:37:20.715332Z",
       "status": "failed",
       "last_success_at": "2026-12-23T10:16:10.813552Z",
       "error": "http_404",
@@ -276,9 +276,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-30T17:43:01.981954Z",
+      "checked_at": "2026-12-31T06:37:20.715332Z",
       "status": "success",
-      "last_success_at": "2026-12-30T17:43:01.981954Z",
+      "last_success_at": "2026-12-31T06:37:20.715332Z",
       "error": null,
       "article_count": 0
     }
