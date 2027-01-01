@@ -1,11 +1,41 @@
 {
   "version": 1,
-  "checked_at": "2026-12-31T15:22:06.483207Z",
-  "last_success_at": "2026-12-31T15:22:06.483207Z",
-  "last_changed_at": "2026-12-31T15:22:06.483207Z",
+  "checked_at": "2027-01-01T11:15:49.558438Z",
+  "last_success_at": "2027-01-01T11:15:49.558438Z",
+  "last_changed_at": "2027-01-01T11:15:49.558438Z",
   "status": "partial",
-  "new_count": 1,
+  "new_count": 3,
   "articles": [
+    {
+      "title": "US to install 15% tariff on refined copper starting Jan. 1",
+      "url": "https://supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+      "published_at": "2027-01-01T00:43:00Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2027-01-01T11:15:49.558438Z"
+    },
+    {
+      "title": "Trump hikes tariffs on cars, auto parts from Canada",
+      "url": "https://supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+      "published_at": "2026-12-31T23:24:49Z",
+      "date_kind": "published",
+      "source_id": "supply-chain-dive",
+      "source": "Supply Chain Dive",
+      "topic": "supply-chain",
+      "first_seen_at": "2027-01-01T11:15:49.558438Z"
+    },
+    {
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "url": "https://spectrum.ieee.org/computer-science-board-game",
+      "published_at": "2026-12-31T19:00:02Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2027-01-01T11:15:49.558438Z"
+    },
     {
       "title": "Here’s to a Year of Innovating Interestingly",
       "url": "https://spectrum.ieee.org/weird-times-in-tech",
@@ -87,16 +117,6 @@
       "first_seen_at": "2026-12-29T04:39:55.249954Z"
     },
     {
-      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
-      "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
-      "published_at": "2026-12-27T15:00:02Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-29T04:39:55.249954Z"
-    },
-    {
       "title": "US, China extend trade truce by six months as talks continue",
       "url": "https://supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
       "published_at": "2026-12-23T21:19:00Z",
@@ -145,26 +165,6 @@
       "source": "Supply Chain Dive",
       "topic": "logistics",
       "first_seen_at": "2026-12-24T03:22:46.007739Z"
-    },
-    {
-      "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
-      "url": "https://supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
-      "published_at": "2026-12-22T20:52:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "procurement",
-      "first_seen_at": "2026-12-23T10:16:10.813552Z"
-    },
-    {
-      "title": "UniUni placed in receivership as brands, 3PLs navigate US pickup halt",
-      "url": "https://supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
-      "published_at": "2026-12-22T17:34:00Z",
-      "date_kind": "published",
-      "source_id": "supply-chain-dive",
-      "source": "Supply Chain Dive",
-      "topic": "supply-chain",
-      "first_seen_at": "2026-12-23T10:16:10.813552Z"
     },
     {
       "title": "Hoshin Kanri How-Tos",
@@ -233,9 +233,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2026-12-31T15:22:06.483207Z",
+      "checked_at": "2027-01-01T11:15:49.558438Z",
       "status": "success",
-      "last_success_at": "2026-12-31T15:22:06.483207Z",
+      "last_success_at": "2027-01-01T11:15:49.558438Z",
       "error": null,
       "article_count": 8
     },
@@ -244,9 +244,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2026-12-31T15:22:06.483207Z",
+      "checked_at": "2027-01-01T11:15:49.558438Z",
       "status": "success",
-      "last_success_at": "2026-12-31T15:22:06.483207Z",
+      "last_success_at": "2027-01-01T11:15:49.558438Z",
       "error": null,
       "article_count": 8
     },
@@ -255,7 +255,7 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2026-12-31T15:22:06.483207Z",
+      "checked_at": "2027-01-01T11:15:49.558438Z",
       "status": "failed",
       "last_success_at": "2026-12-23T10:16:10.813552Z",
       "error": "http_404",
@@ -266,9 +266,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2026-12-31T15:22:06.483207Z",
+      "checked_at": "2027-01-01T11:15:49.558438Z",
       "status": "success",
-      "last_success_at": "2026-12-31T15:22:06.483207Z",
+      "last_success_at": "2027-01-01T11:15:49.558438Z",
       "error": null,
       "article_count": 0
     }
