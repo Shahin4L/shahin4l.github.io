@@ -1,11 +1,21 @@
 {
   "version": 1,
-  "checked_at": "2027-01-01T11:15:49.558438Z",
-  "last_success_at": "2027-01-01T11:15:49.558438Z",
-  "last_changed_at": "2027-01-01T11:15:49.558438Z",
+  "checked_at": "2027-01-02T07:48:08.544208Z",
+  "last_success_at": "2027-01-02T07:48:08.544208Z",
+  "last_changed_at": "2027-01-02T07:48:08.544208Z",
   "status": "partial",
-  "new_count": 3,
+  "new_count": 1,
   "articles": [
+    {
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "url": "https://spectrum.ieee.org/rd-spending",
+      "published_at": "2027-01-01T14:00:02Z",
+      "date_kind": "published",
+      "source_id": "ieee-spectrum",
+      "source": "IEEE Spectrum",
+      "topic": "engineering",
+      "first_seen_at": "2027-01-02T07:48:08.544208Z"
+    },
     {
       "title": "US to install 15% tariff on refined copper starting Jan. 1",
       "url": "https://supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
@@ -105,16 +115,6 @@
       "source": "IEEE Spectrum",
       "topic": "engineering",
       "first_seen_at": "2026-12-30T09:26:04.615581Z"
-    },
-    {
-      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
-      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
-      "published_at": "2026-12-28T15:00:03Z",
-      "date_kind": "published",
-      "source_id": "ieee-spectrum",
-      "source": "IEEE Spectrum",
-      "topic": "engineering",
-      "first_seen_at": "2026-12-29T04:39:55.249954Z"
     },
     {
       "title": "US, China extend trade truce by six months as talks continue",
@@ -233,9 +233,9 @@
       "name": "Supply Chain Dive",
       "url": "https://www.supplychaindive.com/",
       "feed": "https://www.supplychaindive.com/feeds/news/",
-      "checked_at": "2027-01-01T11:15:49.558438Z",
+      "checked_at": "2027-01-02T07:48:08.544208Z",
       "status": "success",
-      "last_success_at": "2027-01-01T11:15:49.558438Z",
+      "last_success_at": "2027-01-02T07:48:08.544208Z",
       "error": null,
       "article_count": 8
     },
@@ -244,9 +244,9 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/",
       "feed": "https://spectrum.ieee.org/feeds/feed.rss",
-      "checked_at": "2027-01-01T11:15:49.558438Z",
+      "checked_at": "2027-01-02T07:48:08.544208Z",
       "status": "success",
-      "last_success_at": "2027-01-01T11:15:49.558438Z",
+      "last_success_at": "2027-01-02T07:48:08.544208Z",
       "error": null,
       "article_count": 8
     },
@@ -255,7 +255,7 @@
       "name": "Lean Enterprise Institute",
       "url": "https://www.lean.org/the-lean-post/",
       "feed": "https://www.lean.org/feed/",
-      "checked_at": "2027-01-01T11:15:49.558438Z",
+      "checked_at": "2027-01-02T07:48:08.544208Z",
       "status": "failed",
       "last_success_at": "2026-12-23T10:16:10.813552Z",
       "error": "http_404",
@@ -266,9 +266,9 @@
       "name": "MIT Center for Transportation & Logistics",
       "url": "https://ctl.mit.edu/news",
       "feed": "https://ctl.mit.edu/rss.xml",
-      "checked_at": "2027-01-01T11:15:49.558438Z",
+      "checked_at": "2027-01-02T07:48:08.544208Z",
       "status": "success",
-      "last_success_at": "2027-01-01T11:15:49.558438Z",
+      "last_success_at": "2027-01-02T07:48:08.544208Z",
       "error": null,
       "article_count": 0
     }
